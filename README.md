@@ -1,6 +1,6 @@
 # Heavy Supplier, Inventory & Warehouse Analytics
 
-![Project](https://img.shields.io/badge/Project-Heavy%20Supplier%20Analytics-blue?style=for-the-badge) ![Sprint](https://img.shields.io/badge/Sprint-Week%2008%20Complete-brightgreen?style=for-the-badge) ![Validation](https://img.shields.io/badge/Validation-All%20checks%20passing-success?style=for-the-badge)
+![Project](https://img.shields.io/badge/Project-Heavy%20Supplier%20Analytics-blue?style=for-the-badge) ![Sprint](https://img.shields.io/badge/Sprint-Week%2009%20In%20Progress-brightgreen?style=for-the-badge) ![Validation](https://img.shields.io/badge/Validation-All%20checks%20passing-success?style=for-the-badge)
 
 A CadetX Virtual Work Experience project analysing a heavy machinery supplier's sales, inventory, purchasing and warehouse operations across 12 relational data tables, to support evidence-based decisions on stock management, supplier performance and customer value.
 
@@ -31,15 +31,14 @@ A four-person analytics team working in agile sprints with rotating weekly leade
 | Name | Role | Focus | Week 4 question | Week 5 questions |
 | :---- | :---- | :---- | :---- | :---- |
 | Chandrashekhar Deurghare | BI Analyst | Product, inventory and warehouse data integration and reporting | Q2 Regional concentration | Q6 Margin concentration |
-| Salim Bello Muhammad | BI Analyst | Sales, customer and supplier data integration and reporting | Q1 Revenue drift | Q3 Cancellation, Q5 Customer lifetime value |
+| Salim Bello Muhammad | BI Analyst | Sales, customer and supplier data integration and reporting | Q1 Revenue drift | Q3 Cancellation, Q5 Customer lifetime value |Dataset structure review and forecasting readiness | Q8 Supplier differentiation, plus review of all four findings | Q7 Lead-time seasonality, review of all Week 5 findings |
 | Ibrahim Khalil Umar | Data Analyst | Data quality, field-level cleaning and validation | Q10 Stock scale | Q11 gate and scenario, Q12 Ledger mismatches |
-| Abdibasid Mohamed Ali | Data Scientist | Dataset structure review and forecasting readiness | Q8 Supplier differentiation, plus review of all four findings | Q7 Lead-time seasonality, review of all Week 5 findings |
 
 ---
 
 ## 3\. Current Status and Authoritative Data
 
-Weeks 1 to 8 are complete. Every notebook runs end to end with no errors and stops if any of its validation checks fail.
+Weeks 1 to 9 are complete. Every notebook runs end to end with no errors and stops if any of its validation checks fail.
 
 **The authoritative dataset is the set of corrected Week 2 merged files** in `week-02/reports/week_02/merged/`: `sales_orders_full.csv`, `invoices_with_payments.csv`, `purchase_orders_full.csv`, `inventory_with_ledger.csv` and `stock_ledger_enriched.csv`. Weeks 3 to 8 all read these files. Net revenue is ex-GST and Delivered-only; the first Week 3 draft reported a higher figure that included GST and cancelled orders, and was corrected. The single 89-column merged file described in earlier drafts of this README is **superseded** and is not used by any current notebook.
 
@@ -200,13 +199,26 @@ The dataset is supplied with the programme and cannot be clarified, so these are
 
 ---
 
-## 12\. How to Run
+## 12\. Week 9: Phase 3 Close (complete)
+
+`week-09/standalone_question_reports/` holds one self-contained folder per work item: the Phase 3 close-out (29 checks), lead-time seasonality (5), forecast-linked reorder (30) and reorder cost scenarios (30), all passing (`week-09/validation_report_week09.csv`); `week-09/09_deep_dive_analysis.ipynb` re-runs all four and the section notebooks and rebuilds that file (about five minutes). Also in `week-09/`: `phase3_summary.md` (what Weeks 7 to 9 found and which findings hold) and `kpi_shortlist.md` (17 KPIs for the Phase 4 dashboards, each with value, status, label and limit, and the measures that must not be shown). Open items are in Section 16\.
+
+| Work item | Answer |
+| :---- | :---- |
+| **W9-1 Phase 3 close-out** (29 checks) | Seventeen KPIs recomputed from the corrected data and checked against the published figures: 11 report as they stand, six carry a label (stock, procurement spend, receivables). Seven things must not be shown as dashboard measures (customer segments as treatment groups, churn or lifetime value, supplier rankings, a cost-optimal reorder policy, a collections forecast, seasonality as a finding, unlabelled stock figures). The dashboards use 78 at-risk stock pairs (Week 8), not the 72 from Weeks 6 and 7. Package: `w91_phase3_closeout/`. |
+| **W9-2 Lead-time seasonality** (5 checks) | Supplier lead time does not change by month: 21,630 received purchase orders, 8 suppliers, Holm-adjusted p \= 0.19 to 1.00; a supplier's best and worst month differ by 0.23 to 0.58 days. SUP0008's raw p of 0.017 does not survive correction (Holm 0.87). Scenario only: if East China (62.4% of purchase spend) failed, each other region would carry 165.76% more spend. Package: `w9_2_lead_time_seasonality/`. |
+| **W9-3 Forecast-linked reorder** (30 checks) | On the sales-scale assumption (Q10 unresolved), a reorder point re-computed daily from a demand forecast does not beat the fixed Week 8 point: all earlier days fill 99.29%, the same as the fixed point; 90- and 30-day windows fill 0.26 and 0.36 points less at the same stock. Demand has no trend or seasonality to follow (0 of 180 pairs after Holm). Both fill about 5.4 points more than the existing levels (93.8%) for about 25% more stock. No policy is called optimal. Package: `w93_forecast_reorder/`. |
+| **W9-4 Reorder cost scenarios** (30 checks) | Under assumed costs (holding 20% of stock value a year, ₹10,000 per order, a lost sale costing its margin) every demand-based policy costs about ₹110M to 112M a year against ₹129M for the existing levels, in all 500 simulated paths; the saving survives unless holding costs more than about 25% to 48% of stock value. No single demand-based policy is supported. The costs are assumptions, not data. Package: `w9_4_reorder_cost_scenarios/`. |
+
+---
+
+## 13\. How to Run
 
 Clone the repository and open any notebook (for example `week-05/05_deep_dive_analysis.ipynb`), then run all cells. Each notebook automatically finds the data it needs inside the repository (Week 6 to 8 notebooks also cope with other folder layouts, such as `week-02/reports/merged`, with no setup): the corrected merged files in `week-02/reports/week_02/merged`, the raw `customers.csv` in `raw_data` (Q5), and the Week 3 baseline in `week-03/kpi_outputs` (Q1). Each notebook writes its outputs, charts and a validation report next to itself, and every check passes.
 
 ---
 
-## 13\. Tools Used
+## 14\. Tools Used
 
 - **Python 3** with **pandas**, **NumPy** and **SciPy** for profiling, cleaning, merging, statistical testing and validation  
 - **Jupyter Notebook** for a documented, reproducible workflow  
@@ -215,7 +227,7 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 
 ---
 
-## 14\. Repository Structure
+## 15\. Repository Structure
 
 ```
 ├── processed_data/                 # Cleaned tables
@@ -272,25 +284,37 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 │   ├── analysis_questions_week08.md
 │   ├── week8_findings_summary.md
 │   └── README.md
+├── week-09/                        # Phase 3 close
+│   ├── 09_deep_dive_analysis.ipynb   # Master: re-runs all four, combined validation
+│   ├── standalone_question_reports/  # w91_phase3_closeout, w9_2_lead_time_seasonality, w93_forecast_reorder, w9_4_reorder_cost_scenarios (each: notebook, report, outputs, charts, validation)
+│   ├── section_notebook/             # W9-2, W9-3 and W9-4 sections
+│   ├── validation_report_week09.csv  # combined checks
+│   ├── data_dictionary_week09.md / .csv
+│   ├── phase3_summary.md
+│   ├── kpi_shortlist.md
+│   ├── analysis_questions_week09.md
+│   ├── sprint_notes_week09.md  corrections_log_week09.md
+│   └── README.md
 └── README.md
 ```
 
 ---
 
-## 15\. Open Items After Week 8
+## 16\. Open Items After Week 9
 
 - Ask the business for holding cost, ordering cost and a service target before choosing a reorder policy (W7-4, W8-3); price and quality data would let supplier risk mean more than timing (W8-1, W8-2); quote the fill-rate gap as an upper bound with the stock-cost trade-off beside it.  
-- Q6 margin-concentration redo (Week 5; W7-3 now carries the correct 30-product margin table) and Q7 lead-time seasonality.  
+- Q6 margin-concentration redo (Week 5; W7-3 now carries the correct 30-product margin table). Q7 lead-time seasonality is closed by W9-2 (21,630 received purchase orders, no monthly seasonality after Holm correction).  
 - Week 4 notebook section 4.4: change "8%" to "about 6% (10 of 180)".  
-- Merge the Week 8 questions in `week-08/analysis_questions_week08.md` into the locked questions in `week-03/analysis_questions_locked.md`.  
+- W8-2 supplier risk is still waiting for review by another team member.  
+- Merge `week-09/analysis_questions_week09.md` into `week-03/analysis_questions_locked.md`.  
 - Keep every stock result labelled as resting on the sales-scale assumption (`week-06/stock_scale_note.md`); rebuild first if a corrected purchase scale is ever confirmed.  
 - Re-test the Q5 industry-segment lead and the Q3 2024 cancellation uptick when more data is available.
 
 ---
 
-## 16\. Status
+## 17\. Status
 
-Weeks 1 to 8 are complete and validated (Week 6: Q4 follow-up, Phase 2 coverage, Q13, and stock KPIs with the Q11 rerun, 134 of 134 checks pass; Week 7: forecast baseline, customer behaviour, priority pack and robustness, 105 of 105 notebook checks and 8 of 8 cross-checks pass; Week 8: supplier reliability, supplier risk, stockout and reorder prediction and customer segments, 120 of 120 notebook checks pass). The five corrected Week 2 merged datasets in `week-02/reports/week_02/merged/` are the authoritative data and the base for all later work; the earlier single `merged_dataset.csv` is no longer used.
+Weeks 1 to 9 are complete and validated (Week 6: Q4 follow-up, Phase 2 coverage, Q13, and stock KPIs with the Q11 rerun, 134 of 134 checks pass; Week 7: forecast baseline, customer behaviour, priority pack and robustness, 105 of 105 notebook checks and 8 of 8 cross-checks pass; Week 8: supplier reliability, supplier risk, stockout and reorder prediction and customer segments, 120 of 120 notebook checks pass; Week 9: Phase 3 close-out, lead-time seasonality, forecast-linked reorder and reorder cost scenarios, 94 of 94 notebook checks pass). The five corrected Week 2 merged datasets in `week-02/reports/week_02/merged/` are the authoritative data and the base for all later work; the earlier single `merged_dataset.csv` is no longer used.
 
 Documented limits, carried forward rather than closed:
 

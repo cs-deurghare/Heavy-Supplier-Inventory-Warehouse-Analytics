@@ -26,12 +26,12 @@ This repository holds the code, cleaned data, documentation and findings produce
 
 ## 2\. Team
 
-A four-person analytics team working in agile sprints with rotating weekly leadership.
+A Three-person analytics team working in agile sprints with rotating weekly leadership.
 
 | Name | Role | Focus | Week 4 question | Week 5 questions |
 | :---- | :---- | :---- | :---- | :---- |
 | Chandrashekhar Deurghare | BI Analyst | Product, inventory and warehouse data integration and reporting | Q2 Regional concentration | Q6 Margin concentration |
-| Salim Bello Muhammad | BI Analyst | Sales, customer and supplier data integration and reporting | Q1 Revenue drift | Q3 Cancellation, Q5 Customer lifetime value |Dataset structure review and forecasting readiness | Q8 Supplier differentiation, plus review of all four findings | Q7 Lead-time seasonality, review of all Week 5 findings |
+| Salim Bello Muhammad | BI Analyst | Sales, customer, supplier data integration, reporting,  Dataset structure review and forecasting readiness  | Q1 Revenue drift and Q8 Supplier differentiation, plus review of all four findings | Q3 Cancellation, Q5 Customer lifetime value,  Q7 Lead-time seasonality, review of all Week 5 findings
 | Ibrahim Khalil Umar | Data Analyst | Data quality, field-level cleaning and validation | Q10 Stock scale | Q11 gate and scenario, Q12 Ledger mismatches |
 
 ---

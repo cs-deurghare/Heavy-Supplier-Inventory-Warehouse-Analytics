@@ -1,0 +1,6 @@
+Question,Check_ID,Check_Item,Expected,Actual,Status
+W9-2,1,"Received purchase order count equals 21,630",21630,21630,PASS
+W9-2,2,All 8 suppliers evaluated,8,8,PASS
+W9-2,3,"Holm-adjusted p-values in [0, 1]","[0.0, 1.0]","[0.1932, 1.0000]",PASS
+W9-2,4,Total PO spend conserved under East China reallocation scenario,397602413908.91,397602413908.91,PASS
+W9-2,5,"All required W9-2 CSVs, charts, and report exist and are non-empty",6/6 artifacts present,6/6 artifacts present,PASS

@@ -1,0 +1,12 @@
+Check_Item,Actual,Status
+demand matrix total equals ledger OUT total,1124832,PASS
+test window is 744 days,744,PASS
+every pair earns a positive list-price margin,180,PASS
+"reproduces Week 8 (A fill 93.8%, B-LT 95% fill 99.3%, stock value 397.1M and 498.8M)",0.9384 / 0.9929,PASS
+base-case cost equals holding + ordering + lost margin for every policy,,PASS
+at the break-even holding rate B-LT 95% and A cost the same,,PASS
+"break-even holding rate lies inside its 5,000-resample pair bootstrap interval",,PASS
+both demand-based policies cost less than the existing levels at the base case,,PASS
+chart written,,PASS
+data dictionary records the three cost parameters as Not available (assumed),,PASS
+data dictionary marks inventory unit_cost Usable,,PASS

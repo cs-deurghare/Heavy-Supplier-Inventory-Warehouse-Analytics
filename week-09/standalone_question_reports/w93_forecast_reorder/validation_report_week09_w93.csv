@@ -1,0 +1,31 @@
+Check_ID,Check_Item,Expected,Actual,Status
+1,ledger IN is about 18.1 times OUT (Q10 reproduces),18.13 +/- 0.1,18.13,PASS
+2,180 product-branch pairs,180,180,PASS
+3,demand matrix total equals ledger OUT total,1124832,1124832,PASS
+4,test window is 744 days (2023-01-01 to 2025-01-13),744,744,PASS
+5,every pair has at least 400 training and 200 test received lines,>= 400 / >= 200,457 / 206,PASS
+6,all-earlier-days forecast on the last training day equals the fixed W8-3 training mean and SD,identical,identical,PASS
+7,"rolling forecasts equal plain-loop mean and SD of the days before t (4 pairs, 3 days, 4 windows)",identical,identical,PASS
+8,changing every day from t onwards does not change the forecast at t (no look-ahead),unchanged,unchanged,PASS
+9,demand matrix restored after the look-ahead test,same total,1124832,PASS
+10,vectorised simulator equals a plain day-by-day loop on 5 pairs (S fixed (W8-3)),identical,identical,PASS
+11,vectorised simulator equals a plain day-by-day loop on 5 pairs (F-all),identical,identical,PASS
+12,vectorised simulator equals a plain day-by-day loop on 5 pairs (F-30),identical,identical,PASS
+13,policy A reproduces the W8-3 fill rate (93.8%),0.938355,0.938355,PASS
+14,policy A reproduces the W8-3 stock value and 78 pairs below 95%,397140399 / 78,397140399 / 78,PASS
+15,"fixed point S reproduces the W8-3 B-LT 95% fill (99.3%), stock value and orders",0.992859 / 498768033 / 1598.1,0.992859 / 498768033 / 1598.1,PASS
+16,fill rate lies between 0 and 1 for every policy and pair,0 to 1,ok,PASS
+17,"500 replications, seed 42, 5,000 bootstrap resamples",500 / 42 / 5000,500 / 42 / 5000,PASS
+18,every policy built on the fitted formula beats the existing levels in at least 99% of paths,>= 0.99,1.0,PASS
+19,each matched fixed policy holds within 1% of the forecast-linked policy's average stock,within 1%,max 0.02%,PASS
+20,forecast error for one pair recomputed by a plain loop matches the matrix result (3 origins),identical,identical,PASS
+21,forecast origins stay inside the data (no test of a forecast beyond the last day),True,True,PASS
+22,the all-earlier-days forecast is as accurate as the fixed mean (within 0.5 points) and every shorter window is worse,True,"F-all 44.85, fixed 44.83, 365/90/30: 45.50/47.41/55.18",PASS
+23,71 complete months (February 2019 to December 2024),71,71,PASS
+24,Holm-adjusted p-values are never below the raw p-values,True,True,PASS
+25,fill rises with the service factor for the forecast-linked policy (90 < 95 < 99),monotone,monotone,PASS
+26,one row per pair in the pair table,180,180,PASS
+27,every output table carries a label column,8 of 8,8 of 8,PASS
+28,every stock-value table carries the working-scale sentence,5 of 5,5 of 5,PASS
+29,no output table calls a policy optimal or best,none,none,PASS
+30,eight output tables and two charts written,8 / 2,8 / 2,PASS

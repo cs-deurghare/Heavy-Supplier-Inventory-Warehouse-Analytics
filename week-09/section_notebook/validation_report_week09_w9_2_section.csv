@@ -1,0 +1,3 @@
+Question,Check_ID,Check_Item,Expected,Actual,Status
+W9-2,1,All standalone W9-2 checks passed,True,True,PASS
+W9-2,2,"All W9-2 CSV, chart, and report artifacts non-empty",True,True,PASS

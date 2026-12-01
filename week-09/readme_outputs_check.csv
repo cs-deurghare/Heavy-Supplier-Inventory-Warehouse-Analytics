@@ -1,0 +1,55 @@
+Question,Check_ID,Check_Item,Expected,Actual,Status
+README outputs,1,README.md names `09_deep_dive_analysis.ipynb`: it opens,opens,"4 cells, 0 of 3 code cells executed",PASS
+README outputs,2,README.md names `validation_report_week09.csv`: it opens,opens,137 rows x 6 columns,PASS
+README outputs,3,README.md names `standalone_question_reports/w91_phase3_closeout/`: it opens,opens,folder with 4 entries,PASS
+README outputs,4,README.md names `standalone_question_reports/w9_2_lead_time_seasonality/`: it opens,opens,folder with 5 entries,PASS
+README outputs,5,README.md names `standalone_question_reports/w93_forecast_reorder/`: it opens,opens,folder with 5 entries,PASS
+README outputs,6,README.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/`: it opens,opens,folder with 5 entries,PASS
+README outputs,7,README.md names `section_notebook/`: it opens,opens,folder with 9 entries,PASS
+README outputs,8,README.md names `phase3_summary.md`: it opens,opens,42 lines,PASS
+README outputs,9,README.md names `kpi_shortlist.md`: it opens,opens,72 lines,PASS
+README outputs,10,README.md names `analysis_questions_week09.md`: it opens,opens,12 lines,PASS
+README outputs,11,README.md names `week-03/analysis_questions_locked.md`: it opens,opens,65 lines,PASS
+README outputs,12,README.md names `data_dictionary_week09.csv`: it opens,opens,199 rows x 8 columns,PASS
+README outputs,13,README.md names `sprint_notes_week09.md`: it opens,opens,29 lines,PASS
+README outputs,14,README.md names `corrections_log_week09.md`: it opens,opens,12 lines,PASS
+README outputs,15,README.md names `README_w9_2_chandrashekhar.md`: it opens,opens,10 lines,PASS
+README outputs,16,README.md names `README_w9_3_abdibasid.md`: it opens,opens,23 lines,PASS
+README outputs,17,README.md names `README_w9_4_ibrahim.md`: it opens,opens,24 lines,PASS
+README outputs,18,README.md names `check_readme_outputs.py`: it opens,opens,55 lines,PASS
+README outputs,19,README.md names `readme_outputs_check.csv`: it opens,opens,43 rows x 6 columns,PASS
+README outputs,20,README.md names `combine_validation_week09.py`: it opens,opens,30 lines,PASS
+README outputs,21,README_w9_2_chandrashekhar.md names `standalone_question_reports/w9_2_lead_time_seasonality/w9_2_lead_time_seasonality.ipynb`: it opens,opens,"13 cells, 7 of 8 code cells executed",PASS
+README outputs,22,README_w9_2_chandrashekhar.md names `w9_2_lead_time_seasonality_report.md`: it opens,opens,27 lines,PASS
+README outputs,23,README_w9_2_chandrashekhar.md names `w92_outputs/`: it opens,opens,folder with 3 entries,PASS
+README outputs,24,README_w9_2_chandrashekhar.md names `w92_charts/`: it opens,opens,folder with 2 entries,PASS
+README outputs,25,README_w9_2_chandrashekhar.md names `section_notebook/09_deep_dive_section_w9_2_chandrashekhar.ipynb`: it opens,opens,"9 cells, 4 of 6 code cells executed",PASS
+README outputs,26,README_w9_2_chandrashekhar.md names `validation_report_week09_w9_2_section.csv`: it opens,opens,2 rows x 6 columns,PASS
+README outputs,27,README_w9_2_chandrashekhar.md names `w9_2_section_overview.png`: it opens,opens,image opens,PASS
+README outputs,28,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_forecast_reorder.ipynb`: it opens,opens,"24 cells, 13 of 13 code cells executed",PASS
+README outputs,29,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_forecast_reorder_report.md`: it opens,opens,72 lines,PASS
+README outputs,30,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/validation_report_week09_w93.csv`: it opens,opens,30 rows x 5 columns,PASS
+README outputs,31,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_policy_summary.csv`: it opens,opens,6 rows x 16 columns,PASS
+README outputs,32,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_paired_vs_fixed.csv`: it opens,opens,5 rows x 15 columns,PASS
+README outputs,33,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_paired_vs_existing.csv`: it opens,opens,5 rows x 15 columns,PASS
+README outputs,34,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_stock_matched.csv`: it opens,opens,4 rows x 14 columns,PASS
+README outputs,35,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_forecast_accuracy.csv`: it opens,opens,5 rows x 10 columns,PASS
+README outputs,36,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_demand_pattern_tests.csv`: it opens,opens,2 rows x 9 columns,PASS
+README outputs,37,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_service_level_check.csv`: it opens,opens,6 rows x 13 columns,PASS
+README outputs,38,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_pair_results.csv`: it opens,opens,180 rows x 14 columns,PASS
+README outputs,39,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_charts/w93_01_fill_vs_stock_and_forecast_error.png`: it opens,opens,image opens,PASS
+README outputs,40,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_charts/w93_02_same_stock_comparison.png`: it opens,opens,image opens,PASS
+README outputs,41,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w9_4_reorder_cost_scenarios.ipynb`: it opens,opens,"18 cells, 9 of 9 code cells executed",PASS
+README outputs,42,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w9_4_reorder_cost_scenarios_report.md`: it opens,opens,69 lines,PASS
+README outputs,43,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/validation_report_week09_w9_4.csv`: it opens,opens,30 rows x 5 columns,PASS
+README outputs,44,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_policy_components.csv`: it opens,opens,5 rows x 15 columns,PASS
+README outputs,45,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_cost_grid.csv`: it opens,opens,1600 rows x 11 columns,PASS
+README outputs,46,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_lowest_cost_map.csv`: it opens,opens,320 rows x 9 columns,PASS
+README outputs,47,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_break_even_vs_A.csv`: it opens,opens,4 rows x 19 columns,PASS
+README outputs,48,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_break_even_pairwise.csv`: it opens,opens,10 rows x 6 columns,PASS
+README outputs,49,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_pair_costs_base.csv`: it opens,opens,900 rows x 10 columns,PASS
+README outputs,50,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_charts/w94_01_base_case_and_break_even.png`: it opens,opens,image opens,PASS
+README outputs,51,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_charts/w94_02_lowest_cost_map.png`: it opens,opens,image opens,PASS
+README outputs,52,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_charts/w94_03_stock_vs_lost_margin.png`: it opens,opens,image opens,PASS
+README outputs,53,README_w9_4_ibrahim.md names `section_notebook/09_deep_dive_section_w9_4_ibrahim.ipynb`: it opens,opens,"6 cells, 4 of 4 code cells executed",PASS
+README outputs,54,README_w9_4_ibrahim.md names `data_dictionary_week09.md`: it opens,opens,37 lines,PASS

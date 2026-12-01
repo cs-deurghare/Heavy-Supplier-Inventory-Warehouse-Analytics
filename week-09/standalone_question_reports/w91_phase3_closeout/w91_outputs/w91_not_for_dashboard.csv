@@ -1,0 +1,8 @@
+not_for_dashboard,evidence,reason
+Customer segment as a treatment group,"Week 8, W8-4","Segments are unstable (adjusted Rand index 0.005), do not predict later revenue and show no structure beyond chance. A segment list can be shown as a snapshot, never as groups to treat differently."
+"Churn rate, customer tenure, lifetime value",Week 6 Q13; Week 7 W7-2,The master dates are unusable and every customer ordered in 2019 and 2024; none of the three can be measured.
+Supplier ranking by reliability or risk score,"Week 8, W8-1 and W8-2","Suppliers are not separable on timing, cancellation or share; the risk ranking does not hold in resamples or across data halves. Show the measure by supplier with its interval, not a league table."
+Cost-optimal reorder policy or best service level,Week 6 Q11; Week 8 W8-3,"There is no holding, ordering or stock-out cost data. Show fill rate against stock value; call no policy optimal."
+Collections forecast or bad-debt estimate,Week 6 Q4,Open amounts are an exposure range; payment data is only partly reliable.
+Seasonality or trend lines as findings,Week 5 Q7; Week 7 W7-1; Week 9 W9-2,"No trend or seasonality survives adjustment in the 40 monthly series (W7-1). Lead-time seasonality (Q7) is now tested: W9-2 used 21,630 received purchase orders and found no monthly seasonality after Holm correction."
+Stock value or stock KPIs without the label,Week 6 stock note,Receipts are about 18 times sales (Q10 unresolved); every stock figure rests on the sales scale.

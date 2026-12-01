@@ -1,0 +1,3 @@
+test,pairs,months,raw_p_below_0_05,expected_by_chance,holm_p_below_0_05,smallest_holm_p,median_abs_trend_rho,label
+trend (Spearman with month),180,71,11,9.0,0,0.06720055766976664,0.08736742211015391,Demand pattern tests; no money figures
+"seasonality (Kruskal-Wallis, 12 months)",180,71,5,9.0,0,0.6903861484980668,,Demand pattern tests; no money figures

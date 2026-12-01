@@ -1,0 +1,31 @@
+Check_ID,Check_Item,Expected,Actual,Status
+1,ledger IN is about 18.1 times OUT (Q10 reproduces),18.13 +/- 0.1,18.13,PASS
+2,180 product-branch pairs,180,180,PASS
+3,demand matrix total equals ledger OUT total,1124832,1124832,PASS
+4,test window is 744 days (2023-01-01 to 2025-01-13),744,744,PASS
+5,every pair has at least 400 training and 200 test received lines,>= 400 / >= 200,457 / 206,PASS
+6,sales lines carry the list price on every delivered line (no discounting recorded),100%,1.0000,PASS
+7,sales lines carry the list cost on every delivered line,100%,1.0000,PASS
+8,every pair earns a positive list-price margin (price above cost),180 of 180,180 of 180,PASS
+9,vectorised simulator equals a plain day-by-day loop on 5 pairs (policy A existing),identical,identical,PASS
+10,vectorised simulator equals a plain day-by-day loop on 5 pairs (policy B-LT 95%),identical,identical,PASS
+11,"reproduces Week 8: A fill 93.8%, B-LT 95% fill 99.3%",0.9384 / 0.9929,0.9384 / 0.9929,PASS
+12,"reproduces Week 8 stock value (A 397.1M, B-LT 95% 498.8M)",397.1 / 498.8,397.1 / 498.8,PASS
+13,"reproduces Week 8 orders over the test period (A 1,474, B-LT 95% 1,598)",1473.8 / 1598.1,1473.8 / 1598.1,PASS
+14,fill rate lies between 0 and 1 for every path,0 to 1,ok,PASS
+15,"500 paths, seed 42, 5,000 bootstrap resamples",500 / 42 / 5000,500 / 42 / 5000,PASS
+16,more stock and fewer lost sales as service rises (A < B-LT 90 < B-LT 95 < B-LT 99 in stock value; reverse in lost margin),monotone,monotone,PASS
+17,grid has 8 x 8 x 5 cells for each of 5 policies,1600 rows,1600,PASS
+18,total cost equals holding + ordering + lost-margin cost in every row,all rows,all rows,PASS
+19,"total cost never falls as holding rate, ordering cost or lost-margin multiplier rises",monotone,monotone,PASS
+20,when a lost sale costs nothing (m = 0) the existing levels are cheapest in every cell with h > 0,A in all cells,A in all cells,PASS
+21,"at each break-even the policy and A cost the same (holding rate, ordering cost and multiplier)",difference < Rs 0.001,ok,PASS
+22,"the point break-even holding rate lies inside its 5,000-resample pair bootstrap interval for every policy",inside,inside,PASS
+23,pair-level costs add up to the portfolio cost for every policy,equal,equal,PASS
+24,one row per pair and policy (900),900,900,PASS
+25,three charts written,3,3,PASS
+26,every output table carries the sales-scale label,6 of 6,6 of 6,PASS
+27,"grid, components, break-even and pair tables carry an assumptions column",5 of 5,5 of 5,PASS
+28,"the cost grid marks every cost as an assumed value, not data",all rows,all rows,PASS
+29,output tables written (six),6,6,PASS
+30,no results table calls a policy optimal or best (assumption text excluded),no 'optimal' or 'best',none,PASS

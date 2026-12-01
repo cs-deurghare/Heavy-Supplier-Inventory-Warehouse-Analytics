@@ -1,0 +1,4 @@
+supplier_region,po_spend,baseline_share,reallocated_spend,new_share,pct_increase_on_region,scenario_note
+East China,247995362412.1774,0.6237270040040305,0.0,0.0,-100.0,Scenario only (not a forecast): proportional reallocation
+South China,98313073784.9842,0.2472647809615828,261281236844.4248,0.6571419782785354,165.76448765691168,Scenario only (not a forecast): proportional reallocation
+North China,51293977711.7524,0.1290082150343867,136321177064.48923,0.3428580217214647,165.76448765691163,Scenario only (not a forecast): proportional reallocation

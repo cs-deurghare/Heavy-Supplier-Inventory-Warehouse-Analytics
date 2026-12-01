@@ -1,0 +1,149 @@
+Question,Check_ID,Check_Item,Expected,Actual,Status
+W9-1 Phase 3 close-out,1,"net revenue (INR B), Week 3",22.96,22.96,PASS
+W9-1 Phase 3 close-out,2,"delivered orders, Week 3",18033,18033,PASS
+W9-1 Phase 3 close-out,3,"all orders, Week 3",20000,20000,PASS
+W9-1 Phase 3 close-out,4,"cancellation rate (%), Week 3",9.84,9.84,PASS
+W9-1 Phase 3 close-out,5,"average order value (INR), Week 3",1273165,1273165,PASS
+W9-1 Phase 3 close-out,6,"gross margin (%), Week 7 W7-3",21.56,21.56,PASS
+W9-1 Phase 3 close-out,7,"average delivery lead time (days), Week 3",8.06,8.06,PASS
+W9-1 Phase 3 close-out,8,yearly revenue adds up to the total,22958987430,22958987430,PASS
+W9-1 Phase 3 close-out,9,six years of data,6,6,PASS
+W9-1 Phase 3 close-out,10,"active customers each year are between 495 and 500 (years: 2019: 500, 2020: 500, 2021: 498, 2022: 498, 2023: 500, 2024: 500)",495 to 500,498 to 500,PASS
+W9-1 Phase 3 close-out,11,"top 10% of customers' revenue share (%), Week 7 W7-2",14.3,14.3,PASS
+W9-1 Phase 3 close-out,12,"invoices with reliable payment data, Week 3",17640,17640,PASS
+W9-1 Phase 3 close-out,13,"outstanding on reliable invoices (INR), Week 3",5804303956.73,5804303956.73,PASS
+W9-1 Phase 3 close-out,14,"overdue invoices (reliable), Week 3",5375,5375,PASS
+W9-1 Phase 3 close-out,15,"PO on-time rate (%), Week 8 W8-1",84.9,84.9,PASS
+W9-1 Phase 3 close-out,16,"PO cancellation rate (%), Week 8 W8-1",9.88,9.88,PASS
+W9-1 Phase 3 close-out,17,"lead time above contract (days), Week 8 W8-1",0.5,0.5,PASS
+W9-1 Phase 3 close-out,18,"supplier spend HHI, Week 8 W8-1",0.125,0.125,PASS
+W9-1 Phase 3 close-out,19,"stock turnover per year, Week 6",6.93,6.93,PASS
+W9-1 Phase 3 close-out,20,"median days of cover, Week 6",52.6,52.6,PASS
+W9-1 Phase 3 close-out,21,"fill rate under existing reorder levels (%), Week 8 W8-3",93.8,93.8,PASS
+W9-1 Phase 3 close-out,22,"pairs below 95% fill under existing levels, Week 8 W8-3",78,78,PASS
+W9-1 Phase 3 close-out,23,"fill rate with lead-time-aware trigger at 95% (%), Week 8 W8-3",99.3,99.3,PASS
+W9-1 Phase 3 close-out,24,seventeen KPIs shortlisted,17,17,PASS
+W9-1 Phase 3 close-out,25,every Report with label row carries a label,True,True,PASS
+W9-1 Phase 3 close-out,26,every stock KPI carries the working-scale label,True,True,PASS
+W9-1 Phase 3 close-out,27,no KPI id repeated,17,17,PASS
+W9-1 Phase 3 close-out,28,seven items on the do-not-report list,7,7,PASS
+W9-1 Phase 3 close-out,29,one chart and three tables written,4,4,PASS
+W9-3 Forecast-linked reorder,1,ledger IN is about 18.1 times OUT (Q10 reproduces),18.13 +/- 0.1,18.13,PASS
+W9-3 Forecast-linked reorder,2,180 product-branch pairs,180,180,PASS
+W9-3 Forecast-linked reorder,3,demand matrix total equals ledger OUT total,1124832,1124832,PASS
+W9-3 Forecast-linked reorder,4,test window is 744 days (2023-01-01 to 2025-01-13),744,744,PASS
+W9-3 Forecast-linked reorder,5,every pair has at least 400 training and 200 test received lines,>= 400 / >= 200,457 / 206,PASS
+W9-3 Forecast-linked reorder,6,all-earlier-days forecast on the last training day equals the fixed W8-3 training mean and SD,identical,identical,PASS
+W9-3 Forecast-linked reorder,7,"rolling forecasts equal plain-loop mean and SD of the days before t (4 pairs, 3 days, 4 windows)",identical,identical,PASS
+W9-3 Forecast-linked reorder,8,changing every day from t onwards does not change the forecast at t (no look-ahead),unchanged,unchanged,PASS
+W9-3 Forecast-linked reorder,9,demand matrix restored after the look-ahead test,same total,1124832,PASS
+W9-3 Forecast-linked reorder,10,vectorised simulator equals a plain day-by-day loop on 5 pairs (S fixed (W8-3)),identical,identical,PASS
+W9-3 Forecast-linked reorder,11,vectorised simulator equals a plain day-by-day loop on 5 pairs (F-all),identical,identical,PASS
+W9-3 Forecast-linked reorder,12,vectorised simulator equals a plain day-by-day loop on 5 pairs (F-30),identical,identical,PASS
+W9-3 Forecast-linked reorder,13,policy A reproduces the W8-3 fill rate (93.8%),0.938355,0.938355,PASS
+W9-3 Forecast-linked reorder,14,policy A reproduces the W8-3 stock value and 78 pairs below 95%,397140399 / 78,397140399 / 78,PASS
+W9-3 Forecast-linked reorder,15,"fixed point S reproduces the W8-3 B-LT 95% fill (99.3%), stock value and orders",0.992859 / 498768033 / 1598.1,0.992859 / 498768033 / 1598.1,PASS
+W9-3 Forecast-linked reorder,16,fill rate lies between 0 and 1 for every policy and pair,0 to 1,ok,PASS
+W9-3 Forecast-linked reorder,17,"500 replications, seed 42, 5,000 bootstrap resamples",500 / 42 / 5000,500 / 42 / 5000,PASS
+W9-3 Forecast-linked reorder,18,every policy built on the fitted formula beats the existing levels in at least 99% of paths,>= 0.99,1.0,PASS
+W9-3 Forecast-linked reorder,19,each matched fixed policy holds within 1% of the forecast-linked policy's average stock,within 1%,max 0.02%,PASS
+W9-3 Forecast-linked reorder,20,forecast error for one pair recomputed by a plain loop matches the matrix result (3 origins),identical,identical,PASS
+W9-3 Forecast-linked reorder,21,forecast origins stay inside the data (no test of a forecast beyond the last day),True,True,PASS
+W9-3 Forecast-linked reorder,22,the all-earlier-days forecast is as accurate as the fixed mean (within 0.5 points) and every shorter window is worse,True,"F-all 44.85, fixed 44.83, 365/90/30: 45.50/47.41/55.18",PASS
+W9-3 Forecast-linked reorder,23,71 complete months (February 2019 to December 2024),71,71,PASS
+W9-3 Forecast-linked reorder,24,Holm-adjusted p-values are never below the raw p-values,True,True,PASS
+W9-3 Forecast-linked reorder,25,fill rises with the service factor for the forecast-linked policy (90 < 95 < 99),monotone,monotone,PASS
+W9-3 Forecast-linked reorder,26,one row per pair in the pair table,180,180,PASS
+W9-3 Forecast-linked reorder,27,every output table carries a label column,8 of 8,8 of 8,PASS
+W9-3 Forecast-linked reorder,28,every stock-value table carries the working-scale sentence,5 of 5,5 of 5,PASS
+W9-3 Forecast-linked reorder,29,no output table calls a policy optimal or best,none,none,PASS
+W9-3 Forecast-linked reorder,30,eight output tables and two charts written,8 / 2,8 / 2,PASS
+W9-2 Lead-time seasonality,1,"Received purchase order count equals 21,630",21630,21630,PASS
+W9-2 Lead-time seasonality,2,All 8 suppliers evaluated,8,8,PASS
+W9-2 Lead-time seasonality,3,"Holm-adjusted p-values in [0, 1]","[0.0, 1.0]","[0.1932, 1.0000]",PASS
+W9-2 Lead-time seasonality,4,Total PO spend conserved under East China reallocation scenario,397602413908.91,397602413908.91,PASS
+W9-2 Lead-time seasonality,5,"All required W9-2 CSVs, charts, and report exist and are non-empty",6/6 artifacts present,6/6 artifacts present,PASS
+W9-4 Reorder cost scenarios,1,ledger IN is about 18.1 times OUT (Q10 reproduces),18.13 +/- 0.1,18.13,PASS
+W9-4 Reorder cost scenarios,2,180 product-branch pairs,180,180,PASS
+W9-4 Reorder cost scenarios,3,demand matrix total equals ledger OUT total,1124832,1124832,PASS
+W9-4 Reorder cost scenarios,4,test window is 744 days (2023-01-01 to 2025-01-13),744,744,PASS
+W9-4 Reorder cost scenarios,5,every pair has at least 400 training and 200 test received lines,>= 400 / >= 200,457 / 206,PASS
+W9-4 Reorder cost scenarios,6,sales lines carry the list price on every delivered line (no discounting recorded),100%,1.0000,PASS
+W9-4 Reorder cost scenarios,7,sales lines carry the list cost on every delivered line,100%,1.0000,PASS
+W9-4 Reorder cost scenarios,8,every pair earns a positive list-price margin (price above cost),180 of 180,180 of 180,PASS
+W9-4 Reorder cost scenarios,9,vectorised simulator equals a plain day-by-day loop on 5 pairs (policy A existing),identical,identical,PASS
+W9-4 Reorder cost scenarios,10,vectorised simulator equals a plain day-by-day loop on 5 pairs (policy B-LT 95%),identical,identical,PASS
+W9-4 Reorder cost scenarios,11,"reproduces Week 8: A fill 93.8%, B-LT 95% fill 99.3%",0.9384 / 0.9929,0.9384 / 0.9929,PASS
+W9-4 Reorder cost scenarios,12,"reproduces Week 8 stock value (A 397.1M, B-LT 95% 498.8M)",397.1 / 498.8,397.1 / 498.8,PASS
+W9-4 Reorder cost scenarios,13,"reproduces Week 8 orders over the test period (A 1,474, B-LT 95% 1,598)",1473.8 / 1598.1,1473.8 / 1598.1,PASS
+W9-4 Reorder cost scenarios,14,fill rate lies between 0 and 1 for every path,0 to 1,ok,PASS
+W9-4 Reorder cost scenarios,15,"500 paths, seed 42, 5,000 bootstrap resamples",500 / 42 / 5000,500 / 42 / 5000,PASS
+W9-4 Reorder cost scenarios,16,more stock and fewer lost sales as service rises (A < B-LT 90 < B-LT 95 < B-LT 99 in stock value; reverse in lost margin),monotone,monotone,PASS
+W9-4 Reorder cost scenarios,17,grid has 8 x 8 x 5 cells for each of 5 policies,1600 rows,1600,PASS
+W9-4 Reorder cost scenarios,18,total cost equals holding + ordering + lost-margin cost in every row,all rows,all rows,PASS
+W9-4 Reorder cost scenarios,19,"total cost never falls as holding rate, ordering cost or lost-margin multiplier rises",monotone,monotone,PASS
+W9-4 Reorder cost scenarios,20,when a lost sale costs nothing (m = 0) the existing levels are cheapest in every cell with h > 0,A in all cells,A in all cells,PASS
+W9-4 Reorder cost scenarios,21,"at each break-even the policy and A cost the same (holding rate, ordering cost and multiplier)",difference < Rs 0.001,ok,PASS
+W9-4 Reorder cost scenarios,22,"the point break-even holding rate lies inside its 5,000-resample pair bootstrap interval for every policy",inside,inside,PASS
+W9-4 Reorder cost scenarios,23,pair-level costs add up to the portfolio cost for every policy,equal,equal,PASS
+W9-4 Reorder cost scenarios,24,one row per pair and policy (900),900,900,PASS
+W9-4 Reorder cost scenarios,25,three charts written,3,3,PASS
+W9-4 Reorder cost scenarios,26,every output table carries the sales-scale label,6 of 6,6 of 6,PASS
+W9-4 Reorder cost scenarios,27,"grid, components, break-even and pair tables carry an assumptions column",5 of 5,5 of 5,PASS
+W9-4 Reorder cost scenarios,28,"the cost grid marks every cost as an assumed value, not data",all rows,all rows,PASS
+W9-4 Reorder cost scenarios,29,output tables written (six),6,6,PASS
+W9-4 Reorder cost scenarios,30,no results table calls a policy optimal or best (assumption text excluded),no 'optimal' or 'best',none,PASS
+README outputs,1,README.md names `09_deep_dive_analysis.ipynb`: it opens,opens,"4 cells, 0 of 3 code cells executed",PASS
+README outputs,2,README.md names `validation_report_week09.csv`: it opens,opens,137 rows x 6 columns,PASS
+README outputs,3,README.md names `standalone_question_reports/w91_phase3_closeout/`: it opens,opens,folder with 4 entries,PASS
+README outputs,4,README.md names `standalone_question_reports/w9_2_lead_time_seasonality/`: it opens,opens,folder with 5 entries,PASS
+README outputs,5,README.md names `standalone_question_reports/w93_forecast_reorder/`: it opens,opens,folder with 5 entries,PASS
+README outputs,6,README.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/`: it opens,opens,folder with 5 entries,PASS
+README outputs,7,README.md names `section_notebook/`: it opens,opens,folder with 9 entries,PASS
+README outputs,8,README.md names `phase3_summary.md`: it opens,opens,42 lines,PASS
+README outputs,9,README.md names `kpi_shortlist.md`: it opens,opens,72 lines,PASS
+README outputs,10,README.md names `analysis_questions_week09.md`: it opens,opens,12 lines,PASS
+README outputs,11,README.md names `week-03/analysis_questions_locked.md`: it opens,opens,65 lines,PASS
+README outputs,12,README.md names `data_dictionary_week09.csv`: it opens,opens,199 rows x 8 columns,PASS
+README outputs,13,README.md names `sprint_notes_week09.md`: it opens,opens,29 lines,PASS
+README outputs,14,README.md names `corrections_log_week09.md`: it opens,opens,12 lines,PASS
+README outputs,15,README.md names `README_w9_2_chandrashekhar.md`: it opens,opens,10 lines,PASS
+README outputs,16,README.md names `README_w9_3_abdibasid.md`: it opens,opens,23 lines,PASS
+README outputs,17,README.md names `README_w9_4_ibrahim.md`: it opens,opens,24 lines,PASS
+README outputs,18,README.md names `check_readme_outputs.py`: it opens,opens,55 lines,PASS
+README outputs,19,README.md names `readme_outputs_check.csv`: it opens,opens,43 rows x 6 columns,PASS
+README outputs,20,README.md names `combine_validation_week09.py`: it opens,opens,30 lines,PASS
+README outputs,21,README_w9_2_chandrashekhar.md names `standalone_question_reports/w9_2_lead_time_seasonality/w9_2_lead_time_seasonality.ipynb`: it opens,opens,"13 cells, 7 of 8 code cells executed",PASS
+README outputs,22,README_w9_2_chandrashekhar.md names `w9_2_lead_time_seasonality_report.md`: it opens,opens,27 lines,PASS
+README outputs,23,README_w9_2_chandrashekhar.md names `w92_outputs/`: it opens,opens,folder with 3 entries,PASS
+README outputs,24,README_w9_2_chandrashekhar.md names `w92_charts/`: it opens,opens,folder with 2 entries,PASS
+README outputs,25,README_w9_2_chandrashekhar.md names `section_notebook/09_deep_dive_section_w9_2_chandrashekhar.ipynb`: it opens,opens,"9 cells, 4 of 6 code cells executed",PASS
+README outputs,26,README_w9_2_chandrashekhar.md names `validation_report_week09_w9_2_section.csv`: it opens,opens,2 rows x 6 columns,PASS
+README outputs,27,README_w9_2_chandrashekhar.md names `w9_2_section_overview.png`: it opens,opens,image opens,PASS
+README outputs,28,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_forecast_reorder.ipynb`: it opens,opens,"24 cells, 13 of 13 code cells executed",PASS
+README outputs,29,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_forecast_reorder_report.md`: it opens,opens,72 lines,PASS
+README outputs,30,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/validation_report_week09_w93.csv`: it opens,opens,30 rows x 5 columns,PASS
+README outputs,31,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_policy_summary.csv`: it opens,opens,6 rows x 16 columns,PASS
+README outputs,32,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_paired_vs_fixed.csv`: it opens,opens,5 rows x 15 columns,PASS
+README outputs,33,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_paired_vs_existing.csv`: it opens,opens,5 rows x 15 columns,PASS
+README outputs,34,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_stock_matched.csv`: it opens,opens,4 rows x 14 columns,PASS
+README outputs,35,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_forecast_accuracy.csv`: it opens,opens,5 rows x 10 columns,PASS
+README outputs,36,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_demand_pattern_tests.csv`: it opens,opens,2 rows x 9 columns,PASS
+README outputs,37,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_service_level_check.csv`: it opens,opens,6 rows x 13 columns,PASS
+README outputs,38,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_outputs/w93_pair_results.csv`: it opens,opens,180 rows x 14 columns,PASS
+README outputs,39,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_charts/w93_01_fill_vs_stock_and_forecast_error.png`: it opens,opens,image opens,PASS
+README outputs,40,README_w9_3_abdibasid.md names `standalone_question_reports/w93_forecast_reorder/w93_charts/w93_02_same_stock_comparison.png`: it opens,opens,image opens,PASS
+README outputs,41,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w9_4_reorder_cost_scenarios.ipynb`: it opens,opens,"18 cells, 9 of 9 code cells executed",PASS
+README outputs,42,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w9_4_reorder_cost_scenarios_report.md`: it opens,opens,69 lines,PASS
+README outputs,43,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/validation_report_week09_w9_4.csv`: it opens,opens,30 rows x 5 columns,PASS
+README outputs,44,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_policy_components.csv`: it opens,opens,5 rows x 15 columns,PASS
+README outputs,45,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_cost_grid.csv`: it opens,opens,1600 rows x 11 columns,PASS
+README outputs,46,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_lowest_cost_map.csv`: it opens,opens,320 rows x 9 columns,PASS
+README outputs,47,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_break_even_vs_A.csv`: it opens,opens,4 rows x 19 columns,PASS
+README outputs,48,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_break_even_pairwise.csv`: it opens,opens,10 rows x 6 columns,PASS
+README outputs,49,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_outputs/w94_pair_costs_base.csv`: it opens,opens,900 rows x 10 columns,PASS
+README outputs,50,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_charts/w94_01_base_case_and_break_even.png`: it opens,opens,image opens,PASS
+README outputs,51,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_charts/w94_02_lowest_cost_map.png`: it opens,opens,image opens,PASS
+README outputs,52,README_w9_4_ibrahim.md names `standalone_question_reports/w9_4_reorder_cost_scenarios/w94_charts/w94_03_stock_vs_lost_margin.png`: it opens,opens,image opens,PASS
+README outputs,53,README_w9_4_ibrahim.md names `section_notebook/09_deep_dive_section_w9_4_ibrahim.ipynb`: it opens,opens,"6 cells, 4 of 4 code cells executed",PASS
+README outputs,54,README_w9_4_ibrahim.md names `data_dictionary_week09.md`: it opens,opens,37 lines,PASS

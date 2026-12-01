@@ -1,0 +1,30 @@
+Check_ID,Check_Item,Expected,Actual,Status
+1,"net revenue (INR B), Week 3",22.96,22.96,PASS
+2,"delivered orders, Week 3",18033,18033,PASS
+3,"all orders, Week 3",20000,20000,PASS
+4,"cancellation rate (%), Week 3",9.84,9.84,PASS
+5,"average order value (INR), Week 3",1273165,1273165,PASS
+6,"gross margin (%), Week 7 W7-3",21.56,21.56,PASS
+7,"average delivery lead time (days), Week 3",8.06,8.06,PASS
+8,yearly revenue adds up to the total,22958987430,22958987430,PASS
+9,six years of data,6,6,PASS
+10,"active customers each year are between 495 and 500 (years: 2019: 500, 2020: 500, 2021: 498, 2022: 498, 2023: 500, 2024: 500)",495 to 500,498 to 500,PASS
+11,"top 10% of customers' revenue share (%), Week 7 W7-2",14.3,14.3,PASS
+12,"invoices with reliable payment data, Week 3",17640,17640,PASS
+13,"outstanding on reliable invoices (INR), Week 3",5804303956.73,5804303956.73,PASS
+14,"overdue invoices (reliable), Week 3",5375,5375,PASS
+15,"PO on-time rate (%), Week 8 W8-1",84.9,84.9,PASS
+16,"PO cancellation rate (%), Week 8 W8-1",9.88,9.88,PASS
+17,"lead time above contract (days), Week 8 W8-1",0.5,0.5,PASS
+18,"supplier spend HHI, Week 8 W8-1",0.125,0.125,PASS
+19,"stock turnover per year, Week 6",6.93,6.93,PASS
+20,"median days of cover, Week 6",52.6,52.6,PASS
+21,"fill rate under existing reorder levels (%), Week 8 W8-3",93.8,93.8,PASS
+22,"pairs below 95% fill under existing levels, Week 8 W8-3",78,78,PASS
+23,"fill rate with lead-time-aware trigger at 95% (%), Week 8 W8-3",99.3,99.3,PASS
+24,seventeen KPIs shortlisted,17,17,PASS
+25,every Report with label row carries a label,True,True,PASS
+26,every stock KPI carries the working-scale label,True,True,PASS
+27,no KPI id repeated,17,17,PASS
+28,seven items on the do-not-report list,7,7,PASS
+29,one chart and three tables written,4,4,PASS

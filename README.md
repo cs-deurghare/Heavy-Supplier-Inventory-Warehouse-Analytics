@@ -372,8 +372,6 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 └── README.md
 ```
  
-Week 10 adds `week-10/` (dashboards, KPI framework, checks and the Power BI file).
- 
 ---
  
 ## Documented limits

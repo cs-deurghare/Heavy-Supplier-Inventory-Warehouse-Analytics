@@ -1,13 +1,13 @@
 Check_ID,Page,KPI,Expected,Shown_on_dashboard,Status,Expected_source,Note
-D01,Executive,Net revenue,22.96 bn,22.96bn,PASS,w91_kpi_shortlist S1,Read from the exported dashboard PDF, 7 Dec 2026
-D02,Executive,Fill rate (lead-time-aware),99.3%,99.3%,PASS,w93_policy_summary,Read from the exported dashboard PDF, 7 Dec 2026
-D03,Executive,Pairs below 95% fill (existing levels),78,78,PASS,w93_policy_summary,Read from the exported dashboard PDF, 7 Dec 2026
-D04,Executive,Annual cost (assumed),112 M,112M,PASS,w94_policy_components (B-LT 95%),Read from the exported dashboard PDF, 7 Dec 2026
-D05,Supplier,PO on-time rate,84.9%,84.9%,PASS,w91_kpi_shortlist P1,Read from the exported dashboard PDF, 7 Dec 2026
-D06,Supplier,PO cancellation rate,9.88%,9.88%,PASS,w91_kpi_shortlist P2,Read from the exported dashboard PDF, 7 Dec 2026
-D07,Supplier,Lead time above contract,0.51 days,0.51 Days,PASS,w91_kpi_shortlist P3,Read from the exported dashboard PDF, 7 Dec 2026
-D08,Supplier,Spend concentration (HHI),0.125,0.125,PASS,w91_kpi_shortlist P4,Read from the exported dashboard PDF, 7 Dec 2026
-D09,Inventory,Stock turnover,6.93,6.93,PASS,w91_kpi_shortlist I1,Read from the exported dashboard PDF, 7 Dec 2026
-D10,Inventory,Median days of cover,52.6,52.6,PASS,w91_kpi_shortlist I2,Read from the exported dashboard PDF, 7 Dec 2026
-D11,Inventory,Fill rate | pairs below 95% (existing),93.8% | 78,93.8% | 78,PASS,w91_kpi_shortlist I3,Read from the exported dashboard PDF, 7 Dec 2026
-D12,Inventory,Average stock value (existing),397 M,397M,PASS,w93_policy_summary,Read from the exported dashboard PDF, 7 Dec 2026
+D01,Executive,Net revenue,22.96 bn,22.96bn,PASS,w91_kpi_shortlist S1,"Read from the exported dashboard PDF, 7 Dec 2026"
+D02,Executive,Fill rate (lead-time-aware),99.3%,99.3%,PASS,w93_policy_summary,"Read from the exported dashboard PDF, 7 Dec 2026"
+D03,Executive,Pairs below 95% fill (existing levels),78,78,PASS,w93_policy_summary,"Read from the exported dashboard PDF, 7 Dec 2026"
+D04,Executive,Annual cost (assumed),112 M,112M,PASS,w94_policy_components (B-LT 95%),"Read from the exported dashboard PDF, 7 Dec 2026"
+D05,Supplier,PO on-time rate,84.9%,84.9%,PASS,w91_kpi_shortlist P1,"Read from the exported dashboard PDF, 7 Dec 2026"
+D06,Supplier,PO cancellation rate,9.88%,9.88%,PASS,w91_kpi_shortlist P2,"Read from the exported dashboard PDF, 7 Dec 2026"
+D07,Supplier,Lead time above contract,0.51 days,0.51 Days,PASS,w91_kpi_shortlist P3,"Read from the exported dashboard PDF, 7 Dec 2026"
+D08,Supplier,Spend concentration (HHI),0.125,0.125,PASS,w91_kpi_shortlist P4,"Read from the exported dashboard PDF, 7 Dec 2026"
+D09,Inventory,Stock turnover,6.93,6.93,PASS,w91_kpi_shortlist I1,"Read from the exported dashboard PDF, 7 Dec 2026"
+D10,Inventory,Median days of cover,52.6,52.6,PASS,w91_kpi_shortlist I2,"Read from the exported dashboard PDF, 7 Dec 2026"
+D11,Inventory,Fill rate | pairs below 95% (existing),93.8% | 78,93.8% | 78,PASS,w91_kpi_shortlist I3,"Read from the exported dashboard PDF, 7 Dec 2026"
+D12,Inventory,Average stock value (existing),397 M,397M,PASS,w93_policy_summary,"Read from the exported dashboard PDF, 7 Dec 2026"

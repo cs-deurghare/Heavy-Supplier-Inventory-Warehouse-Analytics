@@ -276,7 +276,7 @@ Phase 3's tested findings become a three-page Power BI report with an 11-KPI fra
 | Dashboard checks D01 to D12 (all pass) | `week-10/dashboard_checks.csv` |
 | Power BI file | `week-10/Week10_Dashboard.pbix` |
  
-Headline values shown: net revenue ₹22.96B, PO on-time 84.9%, cancellation 9.88%, lead time above contract 0.51 days, spend concentration (HHI) 0.125, stock turnover 6.93, median cover 52.6 days, stock ₹397.1M. The dashboard has no ranking of suppliers, no policy called optimal, and stock and cost figures are labelled as above.
+Headline values shown: net revenue ₹22.96B, PO on-time 84.9%, cancellation 9.88%, lead time above contract 0.51 days, spend concentration (HHI) 0.125, stock turnover 6.93, median cover 52.6 days, stock ₹397 M. The dashboard has no ranking of suppliers, no policy called optimal, and stock and cost figures are labelled as above.
  
 ## Week 11: Anomaly Detection and Strategy (in progress)
  
@@ -288,7 +288,9 @@ Detect and explain unusual sales, supplier and stock patterns, then turn the con
  
 Clone the repository and open any notebook (for example `week-05/05_deep_dive_analysis.ipynb`), then run all cells. Each notebook finds the data it needs inside the repository: the corrected merged files in `week-02/reports/week_02/merged`, the raw `customers.csv` in `raw_data` (Q5) and the Week 3 baseline in `week-03/kpi_outputs` (Q1). Each writes its outputs, charts and a validation report next to itself, and every check passes. Week 6 to 9 notebooks also cope with other folder layouts with no setup.
  
-**Dashboard:** open `week-10/Week10_Dashboard.pbix` in Power BI Desktop (Windows) and use Home, then Refresh after pointing the data source folder at `week-02/reports/week_02/merged`.
+**Dashboard:** open `week-10/Week10_Dashboard.pbix` in Power BI Desktop (Windows), set the `DataFolder` parameter to `week-02/reports/week_02/merged` (or update the data source path to that folder), then click **Home → Refresh**.
+
+```
  
 ## Tools used
  

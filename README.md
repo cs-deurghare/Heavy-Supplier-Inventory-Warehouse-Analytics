@@ -324,7 +324,6 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 │   ├── 05_deep_dive_analysis.ipynb   # Master notebook: re-runs all six, 25 checks, combined validation
 │   ├── standalone_question_reports/  # q3_cancellation_concentration, q5_customer_lifetime_value, q6_margin_concentration,
 │   │                                 # q7_lead_time_seasonality, q11_stock_scale_gate, q12_ledger_mismatches
-│   │
 │   ├── validation_report_week05.csv  # 167 checks
 │   ├── validation_report_week05_master.csv  # 25 checks of the master notebook
 │   ├── Corrections_Log_week05.md
@@ -369,7 +368,14 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 │   ├── analysis_questions_week09.md
 │   ├── sprint_notes_week09.md  corrections_log_week09.md
 │   └── README.md
+├── week-10/                        # BI dashboards and KPI framework
+│   ├── dashboards/                 # Dashboard export (PDF) and page images
+│   ├── Executive_Supplier_Inventory_Dashboard.pbix  # Power BI file
+│   ├── KPI_framework.md
+│   ├── README.md
+│   └── dashboard_checks.csv        # Checks D01 to D12
 └── README.md
+```
 ```
  
 ---

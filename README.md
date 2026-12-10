@@ -368,12 +368,12 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 │   ├── analysis_questions_week09.md
 │   ├── sprint_notes_week09.md  corrections_log_week09.md
 │   └── README.md
-├── week-10/                        # BI dashboards and KPI framework
-│   ├── dashboards/                 # Dashboard export (PDF) and page images
+├── week-10/                                         # BI dashboards and KPI framework
+│   ├── dashboards/                                  # Dashboard export (PDF) and page images
 │   ├── Executive_Supplier_Inventory_Dashboard.pbix  # Power BI file
 │   ├── KPI_framework.md
 │   ├── README.md
-│   └── dashboard_checks.csv        # Checks D01 to D12
+│   └── dashboard_checks.csv                         # Checks D01 to D12
 └── README.md
 ```
 ```

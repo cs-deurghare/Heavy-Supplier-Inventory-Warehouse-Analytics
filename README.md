@@ -290,19 +290,18 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
  
 **Dashboard:** open `week-10/Week10_Dashboard.pbix` in Power BI Desktop (Windows), set the `DataFolder` parameter to `week-02/reports/week_02/merged` (or update the data source path to that folder), then click **Home → Refresh**.
 
-```
- 
+
 ## Tools used
- 
+
 | Area | Tools |
 | :---- | :---- |
 | Analysis | Python 3, pandas, NumPy, SciPy |
 | Workflow | Jupyter Notebook |
 | Charts and BI | matplotlib, Power BI Desktop |
 | Collaboration | GitHub |
- 
+
 ---
- 
+
 ## Repository structure
  
 ```
@@ -377,7 +376,6 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 │   ├── README.md
 │   └── dashboard_checks.csv                         # Checks D01 to D12
 └── README.md
-```
 ```
  
 ---

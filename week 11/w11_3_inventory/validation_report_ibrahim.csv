@@ -1,9 +1,0 @@
-check_id,area,check,result,detail
-I01,Inventory,"180 product-branch pairs, each with lead time and demand",PASS,180
-I02,Inventory,Pairs whose reorder level covers less than lead time = 69,PASS,69
-I03,Inventory,"I1 high (65) plus medium (4) = 69, and 65 of the 78 below-95% pairs are in I1",PASS,65 + 4
-I04,Inventory,Ledger mismatches = 14 (Q12),PASS,14
-I05,Inventory,Forecast-point exceptions (fixed point better by over 1 point) = 11,PASS,11
-I06,Inventory,No overstock or slow-mover outliers (robust z 3.5),PASS,0 and 0
-I07,Inventory,Recorded current_stock excluded from all flags (scale unusable),PASS,mean 107240
-I08,Inventory,Fill-rate labels present on all 180 rows,PASS,180

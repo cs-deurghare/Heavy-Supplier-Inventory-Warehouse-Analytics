@@ -1,0 +1,15 @@
+check_id,check,result,detail
+S01,Net revenue reproduces ₹22.96B,PASS,22.9590B
+S02,"Delivered orders 18,033 of 20,000",PASS,18033 of 20000
+S03,Overall cancellation 9.84%,PASS,0.0984
+S04,Monthly revenue table sums to total,PASS,22958987430
+S05,72 months covered (2019-01 to 2024-12),PASS,72 months
+S06,"Monthly orders sum to 20,000",PASS,20000
+S07,180 product-branch pairs,PASS,180
+S08,Pairs below 95% = 78 and matches policy summary,PASS,78
+S09,Mean existing fill rate 93.8% (pair mean vs simulated),PASS,pair mean 0.9405; simulated 0.9384
+S10,Every fill-rate row carries the WORKING SCALE label,PASS,180 rows
+S11,Flag table row count matches rule outputs,PASS,82
+S12,Severe (<90%) plus medium (90-95%) = 78,PASS,41 + 37
+S13,No supplier ranking and no policy called optimal in outputs,PASS,Checked by reading the flag table and summary; none present
+S14,Holm correction applied to monthly cancellation tests (72),PASS,adjusted p never below raw p

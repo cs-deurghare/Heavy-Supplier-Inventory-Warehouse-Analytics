@@ -1,13 +1,13 @@
 <div align="center">
- 
+
 # Heavy Supplier, Inventory & Warehouse Analytics
- 
+
 **Evidence-based decisions on stock, suppliers and customers, from 12 relational tables, a 12-week programme and a three-page Power BI dashboard.**
- 
-![Programme](https://img.shields.io/badge/CadetX-Virtual%20Work%20Experience-1B6B66?style=for-the-badge) ![Sprint](https://img.shields.io/badge/Sprint-Week%2011%20Anomaly%20Detection-C8791A?style=for-the-badge) ![Validation](https://img.shields.io/badge/Week%209%20checks-148%2F148%20passing-success?style=for-the-badge) ![Dashboard](https://img.shields.io/badge/Dashboard-3%20pages-16213A?style=for-the-badge)
- 
-[At a glance](#at-a-glance) · [Team](#team) · [Data](#authoritative-data) · [Weekly findings](#weekly-findings) · [Week 10 dashboard](#week-10-bi-dashboards-and-kpi-framework) · [How to run](#how-to-run) · [Structure](#repository-structure) · [Limits](#documented-limits) · [Open items](#open-items)
- 
+
+![Programme](https://img.shields.io/badge/CadetX-Virtual%20Work%20Experience-1B6B66?style=for-the-badge) ![Sprint](https://img.shields.io/badge/Sprint-Week%2012%20Final%20Package-C8791A?style=for-the-badge) ![Validation](https://img.shields.io/badge/Week%2011%20checks-41%2F41%20passing-success?style=for-the-badge) ![Dashboard](https://img.shields.io/badge/Dashboard-3%20pages-16213A?style=for-the-badge)
+
+[At a glance](#at-a-glance) · [Team](#team) · [Data](#authoritative-data) · [Weekly findings](#weekly-findings) · [Week 10 dashboard](#week-10-bi-dashboards-and-kpi-framework) · [Week 11 anomalies](#week-11-anomaly-detection-and-strategy) · [How to run](#how-to-run) · [Structure](#repository-structure) · [Limits](#documented-limits) · [Open items](#open-items)
+
 </div>
  
 ---
@@ -278,9 +278,30 @@ Phase 3's tested findings become a three-page Power BI report with an 11-KPI fra
  
 Headline values shown: net revenue ₹22.96B, PO on-time 84.9%, cancellation 9.88%, lead time above contract 0.51 days, spend concentration (HHI) 0.125, stock turnover 6.93, median cover 52.6 days, stock ₹397 M. The dashboard has no ranking of suppliers, no policy called optimal, and stock and cost figures are labelled as above.
  
-## Week 11: Anomaly Detection and Strategy (in progress)
- 
-Detect and explain unusual sales, supplier and stock patterns, then turn the confirmed flags into cautious recommendations. Each flag is reviewed by a second teammate before it is reported. Results are added here when validated.
+## Week 11: Anomaly Detection and Strategy
+
+Pre-registered anomaly rules across sales, suppliers and stock (`anomaly_rules.md`), recomputed by independent code (`X01` to `X09`) and peer-reviewed across the team (`41/41` checks passing). Submission folder: `week-11/`.
+
+| Area | Rules & Owner | Key Output |
+| :---- | :---- | :---- |
+| Sales and fill rate | R1–R4 (Salim Bello Muhammad) | 82 rows: July 2020 daily revenue flagged (`₹13.15M/day` vs `₹10.34M` median, `z = 3.85`), 3 product-month `Lead only` items, 0 abnormal cancellation months after Holm correction, 78 fill-rate pairs below 95% (`41` High `<90%`, `37` Medium `90–95%`) |
+| Suppliers | P1–P5 (Chandrashekhar Deurghare) | 6 rows: 0 statistical flags across 144 supplier-year tests (`P1–P3`) and `P4–P5`; East China `62.4%` spend share and `15.1%` late rate kept as `Watch` context (`PROCUREMENT SCALE`) |
+| Inventory | I1–I5 (Ibrahim Khalil Umar) | 96 rows: 69 pairs with reorder cover below mean lead time (`65` High, `4` Medium), 14 `Known` ledger mismatches (`Q12`), 11 `Watch` forecast-point exceptions, 0 overstock or slow movers (`I0: No flag`), `current_stock` excluded (`I6: Do not use`) |
+
+| Deliverable | Location |
+| :---- | :---- |
+| Strategy note and 7 cautious recommendations | `week-11/strategy_note.md` |
+| Pre-registered anomaly rules and thresholds | `week-11/anomaly_rules.md` |
+| Combined flag table (184 rows, peer-reviewed) | `week-11/all_flags_combined.csv` |
+| Validation report (41 checks: 14 sales/fill, 10 supplier, 8 inventory, 9 cross-checks) | `week-11/validation_report_week11.csv` |
+| Sprint notes | `week-11/sprint_notes_week11.md` |
+| Work folders (`w11_1_sales_fill/`, `w11_2_supplier/`, `w11_3_inventory/`) | `week-11/` |
+
+| Flags by | Reviewed by | Status |
+| :---- | :---- | :---- |
+| Salim Bello Muhammad (sales and fill rate) | Chandrashekhar Deurghare | Reviewed and agreed |
+| Chandrashekhar Deurghare (suppliers) | Ibrahim Khalil Umar | Reviewed and agreed |
+| Ibrahim Khalil Umar (inventory) | Salim Bello Muhammad | Reviewed and agreed |
  
 ---
  
@@ -290,6 +311,7 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
  
 **Dashboard:** open `week-10/Week10_Dashboard.pbix` in Power BI Desktop (Windows), set the `DataFolder` parameter to `week-02/reports/week_02/merged` (or update the data source path to that folder), then click **Home → Refresh**.
 
+**Week 11 scripts:** set `DATA_DIR` to the Week 10 data pack's `data` folder (about 26 MB, not stored in the repository) and run each `anomaly_analysis.py` from inside its own folder (`w11_1_sales_fill/`, `w11_2_supplier/`, `w11_3_inventory/`).
 
 ## Tools used
 
@@ -374,10 +396,21 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 │   ├── Executive_Supplier_Inventory_Dashboard.pbix  # Power BI file
 │   ├── KPI_framework.md
 │   ├── README.md
-│   └── dashboard_checks.csv                         # Checks D01 to D12
+│   └── dashboard_checks.csv                             # Checks D01 to D12
+│ 
+├── week-11/                                         # Anomaly detection and strategy recommendations
+│   ├── w11_1_sales_fill/                            # Sales & fill-rate anomalies (R1–R4)
+│   ├── w11_2_supplier/                              # Supplier anomalies (P1–P5)
+│   ├── w11_3_inventory/                             # Inventory anomalies (I1–I5)
+│   ├── README.md
+│   ├── all_flags_combined.csv                       # 184 peer-reviewed rows
+│   ├── anomaly_rules.md
+│   ├── sprint_notes_week11.md
+│   ├── strategy_note.md
+│   └── validation_report_week11.csv                 # 41 checks (including X01–X09 cross-checks)
 └── README.md
 ```
- 
+
 ---
  
 ## Documented limits

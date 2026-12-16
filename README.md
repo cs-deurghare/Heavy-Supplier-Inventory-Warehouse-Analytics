@@ -42,8 +42,8 @@
 | Forecasting and robustness | 8 | Supplier reliability and risk, stockout and reorder prediction, customer segments | Complete |
 | Forecasting and robustness | 9 | Phase 3 close-out, lead-time seasonality, forecast-linked reorder, reorder cost scenarios | Complete |
 | BI and strategy | 10 | Three-page Power BI dashboard and KPI framework | Complete (Power BI file added with the submission) |
-| BI and strategy | 11 | Anomaly detection and strategy recommendations | In progress |
-| BI and strategy | 12 | Final package | Planned |
+| BI and strategy | 11 | Anomaly detection and strategy recommendations | Complete |
+| BI and strategy | 12 | Final package | In Progress |
  
 **Dataset:** 12 source tables covering sales orders, customers, products, suppliers, purchase orders, invoices, payments, stock ledger, branches and inventory.
  

@@ -437,10 +437,11 @@ The dataset is supplied with the programme and cannot be clarified, so these are
 - Re-test the Q5 industry-segment lead and the Q3 2024 cancellation uptick when more data is available.
  
 ---
+ <br>
  
 <div align="center">
  
-CadetX Virtual Work Experience | Heavy Supplier, Inventory & Warehouse Analytics
- 
+# CadetX Virtual Work Experience | Heavy Supplier, Inventory & Warehouse Analytics
+# Thank You 🙏
 </div>
  

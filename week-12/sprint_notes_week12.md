@@ -1,6 +1,6 @@
 # Sprint Notes — Week 12 (Final Delivery)
 
-**Programme:** **CadetX Virtual Work Experience — Heavy Supplier, Inventory & Warehouse Analytics**  
+**Programme:** **CadetX Virtual Work Experience — Heavy Supplier, Inventory & Warehouse Analytics**
 **Team:** Salim Bello Muhammad (BI Analyst), Chandrashekhar Deurghare (BI Analyst, Repo Owner), Ibrahim Khalil Umar (Data Analyst)  
 **Scope:** Final package, portfolio hygiene, cross-week validation sign-off, and GitHub handover
 

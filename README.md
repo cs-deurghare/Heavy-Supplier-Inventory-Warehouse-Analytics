@@ -4,9 +4,9 @@
 
 **Evidence-based decisions on stock, suppliers and customers, from 12 relational tables, a 12-week programme and a three-page Power BI dashboard.**
 
-![Programme](https://img.shields.io/badge/CadetX-Virtual%20Work%20Experience-1B6B66?style=for-the-badge) ![Sprint](https://img.shields.io/badge/Sprint-Week%2012%20Final%20Package-C8791A?style=for-the-badge) ![Validation](https://img.shields.io/badge/Week%2011%20checks-41%2F41%20passing-success?style=for-the-badge) ![Dashboard](https://img.shields.io/badge/Dashboard-3%20pages-16213A?style=for-the-badge)
+![Programme](https://img.shields.io/badge/CadetX-Virtual%20Work%20Experience-1B6B66?style=for-the-badge) ![Sprint](https://img.shields.io/badge/Sprint-Week%2012%20Complete-2EA44F?style=for-the-badge) ![Validation](https://img.shields.io/badge/Week%2011%20checks-41%2F41%20passing-success?style=for-the-badge) ![Dashboard](https://img.shields.io/badge/Dashboard-3%20pages-16213A?style=for-the-badge)
 
-[At a glance](#at-a-glance) · [Team](#team) · [Data](#authoritative-data) · [Weekly findings](#weekly-findings) · [Week 10 dashboard](#week-10-bi-dashboards-and-kpi-framework) · [Week 11 anomalies](#week-11-anomaly-detection-and-strategy) · [How to run](#how-to-run) · [Structure](#repository-structure) · [Limits](#documented-limits) · [Open items](#open-items)
+[At a glance](#at-a-glance) · [Team](#team) · [Data](#authoritative-data) · [Weekly findings](#weekly-findings) · [Week 10 dashboard](#week-10-bi-dashboards-and-kpi-framework) · [Week 11 anomalies](#week-11-anomaly-detection-and-strategy) · [Week 12 final delivery](#week-12-final-delivery) · [How to run](#how-to-run) · [Structure](#repository-structure) · [Limits](#documented-limits) · [Open items](#open-items)
 
 </div>
  
@@ -43,7 +43,7 @@
 | Forecasting and robustness | 9 | Phase 3 close-out, lead-time seasonality, forecast-linked reorder, reorder cost scenarios | Complete |
 | BI and strategy | 10 | Three-page Power BI dashboard and KPI framework | Complete (Power BI file added with the submission) |
 | BI and strategy | 11 | Anomaly detection and strategy recommendations | Complete |
-| BI and strategy | 12 | Final package | In Progress |
+| BI and strategy | 12 | Final presentation and complete repository | Complete |
  
 **Dataset:** 12 source tables covering sales orders, customers, products, suppliers, purchase orders, invoices, payments, stock ledger, branches and inventory.
  
@@ -77,7 +77,7 @@ A three-person analytics team working in agile sprints. The former Data Scientis
  
 ## Authoritative data
  
-Weeks 1 to 10 are complete. Every notebook runs end to end with no errors and stops if any of its validation checks fail.
+Weeks 1 to 12 are complete: the project was successfully completed in Week 12. Every notebook runs end to end with no errors and stops if any of its validation checks fail.
  
 **The authoritative dataset is the set of corrected Week 2 merged files** in `week-02/reports/week_02/merged/`: `sales_orders_full.csv`, `invoices_with_payments.csv`, `purchase_orders_full.csv`, `inventory_with_ledger.csv` and `stock_ledger_enriched.csv`. All later work reads these files. The single 89-column merged file described in earlier drafts is **superseded** and is not used.
  
@@ -305,11 +305,32 @@ Pre-registered anomaly rules across sales, suppliers and stock (`anomaly_rules.m
  
 ---
  
+## Week 12: Final Delivery
+
+The final package: the executive summary, the final presentation in three sections (sales and fill rate, suppliers, inventory), the limits page and the final validation sweep. Start with `week-12/executive_summary.md`.
+
+| Owner | Deliverable | Location |
+| :---- | :---- | :---- |
+| Salim | One-page executive summary with the 7 recommendations | `week-12/executive_summary.md` |
+| Salim | Presentation, sales, cancellations and fill-rate section (PDF) | `week-12/Salim_final_presentation.pdf` |
+| Chandrashekhar | Week 12 overview and handover | `week-12/README_w12_chandrashekhar.md` |
+| Chandrashekhar | Supplier summary (lead-time seasonality and East China what-if) | `week-12/supplier_summery.md` |
+| Chandrashekhar | Presentation, suppliers section (PDF and PowerPoint) | `week-12/week-12_Chandrashekhar_Suppliers_Section.pdf`, `week-12/week-12_Chandrashekhar_Suppliers_Section.pptx` |
+| Ibrahim | Week 12 overview (sweep result, inventory section, limits page) | `week-12/README_w12_ibrahim.md` |
+| Ibrahim | Limits and assumptions page | `week-12/limits_and_assumptions.md` |
+| Ibrahim | Presentation, inventory section and limits slide (PowerPoint) | `week-12/W12_Ibrahim_Inventory_Section.pptx` |
+| Ibrahim | Final validation sweep: script and result | `week-12/final_validation_sweep.py`, `week-12/validation_sweep_week12.csv` |
+| All | Week 12 folder guide and sprint notes | `week-12/README.md`, `week-12/sprint_notes_week12.md` |
+
+---
+
 ## How to run
  
 Clone the repository and open any notebook (for example `week-05/05_deep_dive_analysis.ipynb`), then run all cells. Each notebook finds the data it needs inside the repository: the corrected merged files in `week-02/reports/week_02/merged`, the raw `customers.csv` in `raw_data` (Q5) and the Week 3 baseline in `week-03/kpi_outputs` (Q1). Each writes its outputs, charts and a validation report next to itself, and every check passes. Week 6 to 9 notebooks also cope with other folder layouts with no setup.
  
-**Dashboard:** open `week-10/Week10_Dashboard.pbix` in Power BI Desktop (Windows), set the `DataFolder` parameter to `week-02/reports/week_02/merged` (or update the data source path to that folder), then click **Home → Refresh**.
+**Dashboard:** open `week-10/Executive_Supplier_Inventory_Dashboard.pbix` in Power BI Desktop (Windows), set the `DataFolder` parameter to `week-02/reports/week_02/merged` (or update the data source path to that folder), then click **Home → Refresh**.
+
+**Week 12 validation sweep:** run `python week-12/final_validation_sweep.py` from inside the repository (or pass the repository root). It exits with an error on any failing check; the last result is in `week-12/validation_sweep_week12.csv`.
 
 **Week 11 scripts:** set `DATA_DIR` to the Week 10 data pack's `data` folder (about 26 MB, not stored in the repository) and run each `anomaly_analysis.py` from inside its own folder (`w11_1_sales_fill/`, `w11_2_supplier/`, `w11_3_inventory/`).
 
@@ -408,6 +429,12 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 │   ├── sprint_notes_week11.md
 │   ├── strategy_note.md
 │   └── validation_report_week11.csv                 # 41 checks (including X01–X09 cross-checks)
+├── week-12/                                         # Final delivery
+│   ├── README.md  sprint_notes_week12.md  executive_summary.md  Salim_final_presentation.pdf
+│   ├── README_w12_chandrashekhar.md  supplier_summery.md
+│   ├── week-12_Chandrashekhar_Suppliers_Section.pdf  .pptx
+│   ├── README_w12_ibrahim.md  limits_and_assumptions.md  W12_Ibrahim_Inventory_Section.pptx
+│   └── final_validation_sweep.py  validation_sweep_week12.csv
 └── README.md
 ```
 
@@ -438,6 +465,14 @@ The dataset is supplied with the programme and cannot be clarified, so these are
  
 ---
  <br>
+ 
+<div align="center">
+ 
+# CadetX Virtual Work Experience | Heavy Supplier, Inventory & Warehouse Analytics
+# Thank You 🙏
+</div>
+ 
+
  
 <div align="center">
  

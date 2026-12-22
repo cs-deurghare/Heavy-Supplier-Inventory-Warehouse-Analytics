@@ -44,6 +44,7 @@ week-11,file,week-11/validation_report_week11.csv,41,41,PASS,0 not passing
 week-11,file,week-11/w11_1_sales_fill/validation_report_salim.csv,14,14,PASS,0 not passing
 week-11,file,week-11/w11_2_supplier/validation_report_chandrashekhar.csv,10,10,PASS,0 not passing
 week-11,file,week-11/w11_3_inventory/validation_report_ibrahim.csv,8,8,PASS,0 not passing
+week-12,file,week-12/validation_sweep_week12.csv,75,75,PASS,0 not passing
 week-03,count,week-03/validation_report_week03.csv,22,22,PASS,rows against count stated in README
 week-04,count,week-04/validation_report_week04.csv,37,37,PASS,rows against count stated in README
 week-05,count,week-05/validation_report_week05.csv,167,167,PASS,rows against count stated in README
@@ -64,7 +65,12 @@ week-07,readme,week-07/README.md,7,7,PASS,every named file exists
 week-08,readme,week-08/README.md,9,9,PASS,every named file exists
 week-08,readme,week-08/README_root_week8_section.md,3,3,PASS,every named file exists
 week-08,readme,week-08/README_w8_3_ibrahim.md,7,7,PASS,every named file exists
-week-09,readme,week-09/README.md,12,15,FAIL,README_w9_2_chandrashekhar.md; README_w9_3_abdibasid.md; README_w9_4_ibrahim.md
-week-10,readme,week-10/README.md,7,8,FAIL,Week10_Dashboard.pbix
+week-09,readme,week-09/README.md,15,15,PASS,every named file exists
+week-09,readme,week-09/README_w9_2_chandrashekhar.md,8,8,PASS,every named file exists
+week-09,readme,week-09/README_w9_3_abdibasid.md,13,13,PASS,every named file exists
+week-09,readme,week-09/README_w9_4_ibrahim.md,19,19,PASS,every named file exists
+week-10,readme,week-10/README.md,9,9,PASS,every named file exists
 week-11,readme,week-11/README.md,6,6,PASS,every named file exists
-week-12,readme,week-12/README.md,2,2,PASS,every named file exists
+week-12,readme,week-12/README.md,11,11,PASS,every named file exists
+week-12,readme,week-12/README_w12_chandrashekhar.md,9,9,PASS,every named file exists
+week-12,readme,week-12/README_w12_ibrahim.md,7,7,PASS,every named file exists

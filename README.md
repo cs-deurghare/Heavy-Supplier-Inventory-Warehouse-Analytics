@@ -472,11 +472,3 @@ The dataset is supplied with the programme and cannot be clarified, so these are
 # Thank You 🙏
 </div>
  
-
- 
-<div align="center">
- 
-# CadetX Virtual Work Experience | Heavy Supplier, Inventory & Warehouse Analytics
-# Thank You 🙏
-</div>
- 

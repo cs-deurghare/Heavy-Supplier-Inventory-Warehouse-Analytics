@@ -274,7 +274,7 @@ Phase 3's tested findings become a three-page Power BI report with an 11-KPI fra
 | Dashboard export (PDF) and page images | `week-10/dashboards/` |
 | KPI framework (11 KPIs: definition, source, value, page, refresh, label) | `week-10/KPI_framework.md` |
 | Dashboard checks D01 to D12 (all pass) | `week-10/dashboard_checks.csv` |
-| Power BI file | `week-10/Week10_Dashboard.pbix` |
+| Power BI file | `week-10/Executive_Supplier_Inventory_Dashboard.pbix` |
  
 Headline values shown: net revenue ₹22.96B, PO on-time 84.9%, cancellation 9.88%, lead time above contract 0.51 days, spend concentration (HHI) 0.125, stock turnover 6.93, median cover 52.6 days, stock ₹397 M. The dashboard has no ranking of suppliers, no policy called optimal, and stock and cost figures are labelled as above.
  

@@ -5,7 +5,7 @@
 ## Contents
 | Item | File |
 |---|---|
-| Power BI dashboard | `Week10_Dashboard.pbix` |
+| Power BI dashboard | `week-10/Executive_Supplier_Inventory_Dashboard.pbix` |
 | Dashboard as PDF | `dashboards/Week10_Dashboard.pdf` |
 | Page screenshots | `dashboards/1_Executive.png`, `2_Supplier.png`, `3_Inventory.png` |
 | KPI framework | `KPI_framework.md` |

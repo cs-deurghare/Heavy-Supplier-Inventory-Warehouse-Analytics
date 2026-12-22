@@ -1,0 +1,70 @@
+week,kind,item,expected,actual,status,note
+week-02,file,week-02/reports/week_02/task4a_primary_key_validation.csv,6,6,PASS,0 not passing
+week-02,file,week-02/reports/week_02/task4b_foreign_key_validation.csv,17,17,PASS,0 not passing
+week-02,file,week-02/reports/week_02/task6_integration_validation_summary.csv,3,3,PASS,0 not passing
+week-02,file,week-02/reports/week_02/task7_week2_validation_checklist.csv,12,12,PASS,0 not passing
+week-03,file,week-03/validation_report_week03.csv,22,22,PASS,0 not passing
+week-04,file,week-04/standalone_question_reports/q10_stock_scale/validation_report_week04_q10.csv,24,24,PASS,0 not passing
+week-04,file,week-04/standalone_question_reports/q1_revenue_drift/validation_report_week04_q1.csv,26,26,PASS,0 not passing
+week-04,file,week-04/standalone_question_reports/q2_regional_concentration/validation_report_week04_q2.csv,16,16,PASS,0 not passing
+week-04,file,week-04/validation_report_week04.csv,37,37,PASS,0 not passing
+week-05,file,week-05/standalone_question_reports/q11_stock_scale_gate/validation_report_week05_q11.csv,16,16,PASS,0 not passing
+week-05,file,week-05/standalone_question_reports/q12_ledger_mismatches/validation_report_week05_q12.csv,18,18,PASS,0 not passing
+week-05,file,week-05/standalone_question_reports/q3_cancellation_concentration/validation_report_week05_q3.csv,27,27,PASS,0 not passing
+week-05,file,week-05/standalone_question_reports/q5_customer_lifetime_value/validation_report_week05_q5.csv,34,34,PASS,0 not passing
+week-05,file,week-05/standalone_question_reports/q6_margin_concentration/validation_report_week05_q6.csv,38,38,PASS,0 not passing
+week-05,file,week-05/standalone_question_reports/q7_lead_time_seasonality/validation_report_week05_q7.csv,34,34,PASS,0 not passing
+week-05,file,week-05/validation_report_week05.csv,167,167,PASS,0 not passing
+week-05,file,week-05/validation_report_week05_master.csv,25,25,PASS,0 not passing
+week-06,file,week-06/standalone_question_reports/phase2_coverage/validation_report_week06_coverage.csv,43,43,PASS,0 not passing
+week-06,file,week-06/standalone_question_reports/q13_customer_master_dates/validation_report_week06_q13.csv,25,25,PASS,0 not passing
+week-06,file,week-06/standalone_question_reports/q4_payment_followup/validation_report_week06_q4.csv,43,43,PASS,0 not passing
+week-06,file,week-06/standalone_question_reports/stock_kpis_and_q11_rerun/validation_report_week06_stock.csv,23,23,PASS,0 not passing
+week-06,file,week-06/validation_report_week06.csv,134,134,PASS,0 not passing
+week-07,file,week-07/standalone_question_reports/w71_forecast_baseline/validation_report_week07_w71.csv,27,27,PASS,0 not passing
+week-07,file,week-07/standalone_question_reports/w72_customer_behaviour/validation_report_week07_w72.csv,22,22,PASS,0 not passing
+week-07,file,week-07/standalone_question_reports/w73_priority_pack/validation_report_week07_w73.csv,26,26,PASS,0 not passing
+week-07,file,week-07/standalone_question_reports/w74_lead_time_variation/validation_report_week07_w74.csv,30,30,PASS,0 not passing
+week-07,file,week-07/validation_report_week07.csv,113,113,PASS,0 not passing
+week-08,file,week-08/section_notebook/validation_report_week08_w8_3_section.csv,10,10,PASS,0 not passing
+week-08,file,week-08/standalone_question_reports/w81_supplier_reliability/validation_report_week08_w81.csv,29,29,PASS,0 not passing
+week-08,file,week-08/standalone_question_reports/w82_supplier_risk/validation_report_week08_w82.csv,38,38,PASS,0 not passing
+week-08,file,week-08/standalone_question_reports/w83_stockout_reorder/validation_report_week08_w83.csv,31,31,PASS,0 not passing
+week-08,file,week-08/standalone_question_reports/w84_customer_segments/validation_report_week08_w84.csv,22,22,PASS,0 not passing
+week-08,file,week-08/validation_report_week08.csv,120,120,PASS,0 not passing
+week-09,file,week-09/section_notebook/validation_report_week09_w9_2_section.csv,2,2,PASS,0 not passing
+week-09,file,week-09/section_notebook/validation_report_week09_w9_4_section.csv,11,11,PASS,0 not passing
+week-09,file,week-09/standalone_question_reports/w91_phase3_closeout/validation_report_week09_w91.csv,29,29,PASS,0 not passing
+week-09,file,week-09/standalone_question_reports/w93_forecast_reorder/validation_report_week09_w93.csv,30,30,PASS,0 not passing
+week-09,file,week-09/standalone_question_reports/w9_2_lead_time_seasonality/validation_report_week09_w9_2.csv,5,5,PASS,0 not passing
+week-09,file,week-09/standalone_question_reports/w9_4_reorder_cost_scenarios/validation_report_week09_w9_4.csv,30,30,PASS,0 not passing
+week-09,file,week-09/validation_report_week09.csv,148,148,PASS,0 not passing
+week-10,file,week-10/dashboard_checks.csv,12,12,PASS,0 not passing
+week-11,file,week-11/validation_report_week11.csv,41,41,PASS,0 not passing
+week-11,file,week-11/w11_1_sales_fill/validation_report_salim.csv,14,14,PASS,0 not passing
+week-11,file,week-11/w11_2_supplier/validation_report_chandrashekhar.csv,10,10,PASS,0 not passing
+week-11,file,week-11/w11_3_inventory/validation_report_ibrahim.csv,8,8,PASS,0 not passing
+week-03,count,week-03/validation_report_week03.csv,22,22,PASS,rows against count stated in README
+week-04,count,week-04/validation_report_week04.csv,37,37,PASS,rows against count stated in README
+week-05,count,week-05/validation_report_week05.csv,167,167,PASS,rows against count stated in README
+week-06,count,week-06/validation_report_week06.csv,134,134,PASS,rows against count stated in README
+week-07,count,week-07/validation_report_week07.csv,113,113,PASS,rows against count stated in README
+week-08,count,week-08/validation_report_week08.csv,120,120,PASS,rows against count stated in README
+week-10,count,week-10/dashboard_checks.csv,12,12,PASS,rows against count stated in README
+week-11,count,week-11/validation_report_week11.csv,41,41,PASS,rows against count stated in README
+week-05,sum,week-05/validation_report_week05.csv,167,167,PASS,standalone files
+week-06,sum,week-06/validation_report_week06.csv,134,134,PASS,standalone files
+week-07,sum,week-07/validation_report_week07.csv,113,113,PASS,standalone files plus 8 cross-checks
+week-08,sum,week-08/validation_report_week08.csv,120,120,PASS,standalone files
+week-09,sum,week-09/validation_report_week09.csv,148,148,PASS,standalone files plus README output checks
+week-03,readme,week-03/README_how_to_run.md,9,9,PASS,every named file exists
+week-04,readme,week-04/README_how_to_run.md,8,8,PASS,every named file exists
+week-05,readme,week-05/README_how_to_run.md,10,10,PASS,every named file exists
+week-07,readme,week-07/README.md,7,7,PASS,every named file exists
+week-08,readme,week-08/README.md,9,9,PASS,every named file exists
+week-08,readme,week-08/README_root_week8_section.md,3,3,PASS,every named file exists
+week-08,readme,week-08/README_w8_3_ibrahim.md,7,7,PASS,every named file exists
+week-09,readme,week-09/README.md,12,15,FAIL,README_w9_2_chandrashekhar.md; README_w9_3_abdibasid.md; README_w9_4_ibrahim.md
+week-10,readme,week-10/README.md,7,8,FAIL,Week10_Dashboard.pbix
+week-11,readme,week-11/README.md,6,6,PASS,every named file exists
+week-12,readme,week-12/README.md,2,2,PASS,every named file exists

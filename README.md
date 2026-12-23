@@ -517,6 +517,7 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 │   ├── sprint_notes_week11.md
 │   ├── strategy_note.md
 │   └── validation_report_week11.csv                 # 41 checks (including X01–X09 cross-checks)
+│
 ├── week-12/                                         # Final delivery
 │   ├── README.md  sprint_notes_week12.md  executive_summary.md  Salim_final_presentation.pdf
 │   ├── README_w12_chandrashekhar.md  supplier_summery.md

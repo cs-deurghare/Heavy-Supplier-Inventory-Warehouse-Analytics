@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Heavy Supplier, Inventory and Warehouse Analytics" width="100%">
+<img src="banner.png" alt="Heavy Supplier, Inventory and Warehouse Analytics" width="100%">
 
 <br>
 
@@ -435,7 +435,7 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 ## Repository structure
  
 ```
-├── assets/                         # README banner and project-complete graphic
+├── banner.png  project_complete.png  # README images
 ├── processed_data/                 # Cleaned tables
 ├── raw_data/                       # Original source tables
 ├── week-01/                        # Profiling notebook and report, data dictionary draft, KPI proposal
@@ -556,7 +556,7 @@ The dataset is supplied with the programme and cannot be clarified, so these are
 
 <div align="center">
 
-<img src="assets/project_complete.png" alt="Project complete: 12 weeks, one complete analytics project" width="460">
+<img src="project_complete.png" alt="Project complete: 12 weeks, one complete analytics project" width="460">
 
 ### CadetX Virtual Work Experience · Heavy Supplier, Inventory & Warehouse Analytics
 

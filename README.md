@@ -557,7 +557,7 @@ The dataset is supplied with the programme and cannot be clarified, so these are
 
 <div align="center">
 
-<img src="project_complete.png.jpeg" alt="Project complete: 12 weeks, one complete analytics project" width="800">
+<img src="project_complete.png" alt="Project complete: 12 weeks, one complete analytics project" width="900">
 
 ### CadetX Virtual Work Experience · Heavy Supplier, Inventory & Warehouse Analytics
 

@@ -1,63 +1,150 @@
 <div align="center">
 
-# Heavy Supplier, Inventory & Warehouse Analytics
+<img src="assets/banner.png" alt="Heavy Supplier, Inventory and Warehouse Analytics" width="100%">
 
-**Evidence-based decisions on stock, suppliers and customers, from 12 relational tables, a 12-week programme and a three-page Power BI dashboard.**
+<br>
 
-![Programme](https://img.shields.io/badge/CadetX-Virtual%20Work%20Experience-1B6B66?style=for-the-badge) ![Sprint](https://img.shields.io/badge/Sprint-Week%2012%20Complete-2EA44F?style=for-the-badge) ![Validation](https://img.shields.io/badge/Week%2011%20checks-41%2F41%20passing-success?style=for-the-badge) ![Dashboard](https://img.shields.io/badge/Dashboard-3%20pages-16213A?style=for-the-badge)
+![Programme](https://img.shields.io/badge/CadetX-Virtual%20Work%20Experience-1B6B66?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Project%20Completed-2EA44F?style=for-the-badge)
+![Weeks](https://img.shields.io/badge/Weeks-12%20of%2012-0B2545?style=for-the-badge)
+![Validation](https://img.shields.io/badge/Week%2011%20checks-41%2F41%20passing-success?style=for-the-badge)
+![Dashboard](https://img.shields.io/badge/Power%20BI-3%20pages-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-[At a glance](#at-a-glance) · [Team](#team) · [Data](#authoritative-data) · [Weekly findings](#weekly-findings) · [Week 10 dashboard](#week-10-bi-dashboards-and-kpi-framework) · [Week 11 anomalies](#week-11-anomaly-detection-and-strategy) · [Week 12 final delivery](#week-12-final-delivery) · [How to run](#how-to-run) · [Structure](#repository-structure) · [Limits](#documented-limits) · [Open items](#open-items)
+![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+
+**[Start here](#start-here)** · **[Results](#results-at-a-glance)** · **[Recommendations](#what-we-recommend)** · **[Team](#team)** · **[Weekly findings](#weekly-findings)** · **[Dashboard](#week-10-bi-dashboards-and-kpi-framework)** · **[Final delivery](#week-12-final-delivery)** · **[How to run](#how-to-run)** · **[Limits](#documented-limits)**
 
 </div>
- 
+
 ---
- 
-## At a glance
- 
-| Measure | Value | Source |
-| :---- | ----: | :---- |
-| Net revenue (ex-GST, Delivered only) | ₹22.96B | 18,033 delivered of 20,000 orders |
-| Gross margin | 21.6% | Week 2 recalculation |
-| Fill rate, existing reorder levels | 93.8% | W8-3, 78 of 180 pairs below 95% |
-| Fill rate, lead-time-aware reorder point | 99.3% | W8-3, 95% service |
-| Annual cost, existing levels vs demand-based | ₹129M vs about ₹112M | W9-4, **assumed costs** |
-| Purchase orders on time | 84.9% | Week 10 dashboard |
-| Stock turnover and median cover | 6.93 a year, 52.6 days | Week 10 dashboard |
- 
+
+> [!NOTE]
+> **Project completed.** Twelve weeks, twelve relational tables and three analysts, from raw files to validated, board-ready recommendations. Every figure in this repository is validated, labelled and traceable to a notebook.
+
+## Start here
+
+| If you want to... | Open |
+| :---- | :---- |
+| Read the answer in one page | [`week-12/executive_summary.md`](week-12/executive_summary.md) |
+| See the final presentations | [Sales and fill rate](week-12/Salim_final_presentation.pdf) · [Suppliers](week-12/week-12_Chandrashekhar_Suppliers_Section.pdf) · [Inventory](week-12/W12_Ibrahim_Inventory_Section.pptx) |
+| Explore the dashboard | [`week-10/`](week-10/) (Power BI file, PDF export and page images) |
+| Check what we do not claim | [`week-12/limits_and_assumptions.md`](week-12/limits_and_assumptions.md) |
+| See the 184 anomaly flags | [`week-11/all_flags_combined.csv`](week-11/all_flags_combined.csv) |
+| Re-run the checks | [How to run](#how-to-run) |
+
+---
+
+## Results at a glance
+
+<table>
+<tr>
+<td align="center"><h3>₹22.96B</h3>net revenue<br><sub>18,033 delivered of 20,000 orders</sub></td>
+<td align="center"><h3>21.6%</h3>gross margin<br><sub>Week 2 recalculation</sub></td>
+<td align="center"><h3>93.8%</h3>fill rate today<br><sub>78 of 180 pairs below 95%</sub></td>
+<td align="center"><h3>99.3%</h3>fill rate, lead-time-aware<br><sub>simulation, 95% service</sub></td>
+</tr>
+<tr>
+<td align="center"><h3>84.9%</h3>purchase orders on time<br><sub>Week 10 dashboard</sub></td>
+<td align="center"><h3>6.93</h3>stock turns a year<br><sub>median cover 52.6 days</sub></td>
+<td align="center"><h3>₹129M</h3>annual cost, existing levels<br><sub>assumed costs</sub></td>
+<td align="center"><h3>~₹112M</h3>annual cost, demand-based<br><sub>assumed costs</sub></td>
+</tr>
+</table>
+
+> [!IMPORTANT]
 > **Read this before quoting any stock number.** Every stock result rests on the **sales-scale assumption** (Q10 is unresolved) and is labelled WORKING SCALE or PROCUREMENT SCALE. Cost figures are **ASSUMED**, not data. We rank no suppliers and call no reorder policy optimal.
- 
+
+<details>
+<summary><b>How the project flows (click to expand)</b></summary>
+
+```mermaid
+flowchart LR
+    A[12 raw tables] --> B[Profile and clean<br>Weeks 1-2]
+    B --> C[Merge and validate<br>5 corrected datasets]
+    C --> D[Measure and lock questions<br>Week 3]
+    D --> E[Deep dive<br>Weeks 4-6]
+    E --> F[Forecast and robustness<br>Weeks 7-9]
+    F --> G[Power BI dashboard<br>Week 10]
+    G --> H[Anomaly detection<br>Week 11]
+    H --> I[Recommendations and<br>final delivery<br>Week 12]
+    style A fill:#0B2545,color:#fff
+    style I fill:#2EA44F,color:#fff
+```
+
+</details>
+
+<details>
+<summary><b>Where the numbers come from (charts)</b></summary>
+
+```mermaid
+pie showData title Orders by outcome (20,000 orders)
+    "Delivered" : 18033
+    "Cancelled" : 1967
+```
+
+```mermaid
+pie showData title Share of purchase spend by supplier region (PROCUREMENT SCALE, %)
+    "East China" : 62.4
+    "South China" : 24.7
+    "North China" : 12.9
+```
+
+East China's share is a **planning risk, not a verdict on any supplier**. The outage what-if is a scenario, not a forecast.
+
+</details>
+
 ---
- 
+
+## What we recommend
+
+| # | Action | Confidence |
+| :---: | :---- | :---: |
+| 1 | Review reorder levels for the 78 pairs below 95% fill (the 41 below 90% first), so they cover demand over lead time | Medium |
+| 2 | Keep a fixed 95% reorder point; do not adopt a forecast-linked one | Medium |
+| 3 | Treat East China concentration (62.4% of spend) as a planning risk and ask the business about substitutes | Medium |
+| 4 | Open no supplier-specific follow-ups and rank no suppliers | High |
+| 5 | Ask the business what happened in July 2020 | Low |
+| 6 | Obtain holding cost, ordering cost and a service target before choosing a policy | High |
+| 7 | Correct the 14 master stock balances that disagree with the ledger | High |
+
+Full evidence for each: [`week-11/strategy_note.md`](week-11/strategy_note.md).
+
+---
+
 ## Programme map
- 
+
 | Phase | Weeks | Focus | Status |
 | :---- | :---: | :---- | :---: |
-| Foundation | 1 | Profile, clean and validate the 12 raw tables | Complete |
-| Integration | 2 | Merge the tables into analysis-ready datasets and validate every join | Complete |
-| Measurement | 3 | First KPIs and the locked analysis questions | Complete |
-| Deep dive | 4 | Q1, Q2, Q8, Q10 with tested, reproducible analysis | Complete |
-| Deep dive | 5 | Q3, Q5, Q6, Q7, Q12 and the Q11 gate | Complete |
-| Deep dive | 6 | Phase 2 close: Q4 follow-up, Q13, stock KPIs, ABC classes, branch throughput | Complete |
-| Forecasting and robustness | 7 | Forecast baseline for 40 monthly series, customer behaviour, priority pack, lead-time variation | Complete |
-| Forecasting and robustness | 8 | Supplier reliability and risk, stockout and reorder prediction, customer segments | Complete |
-| Forecasting and robustness | 9 | Phase 3 close-out, lead-time seasonality, forecast-linked reorder, reorder cost scenarios | Complete |
-| BI and strategy | 10 | Three-page Power BI dashboard and KPI framework | Complete (Power BI file added with the submission) |
-| BI and strategy | 11 | Anomaly detection and strategy recommendations | Complete |
-| BI and strategy | 12 | Final presentation and complete repository | Complete |
- 
+| Foundation | 1 | Profile, clean and validate the 12 raw tables | ✅ Complete |
+| Integration | 2 | Merge the tables into analysis-ready datasets and validate every join | ✅ Complete |
+| Measurement | 3 | First KPIs and the locked analysis questions | ✅ Complete |
+| Deep dive | 4 | Q1, Q2, Q8, Q10 with tested, reproducible analysis | ✅ Complete |
+| Deep dive | 5 | Q3, Q5, Q6, Q7, Q12 and the Q11 gate | ✅ Complete |
+| Deep dive | 6 | Phase 2 close: Q4 follow-up, Q13, stock KPIs, ABC classes, branch throughput | ✅ Complete |
+| Forecasting and robustness | 7 | Forecast baseline for 40 monthly series, customer behaviour, priority pack, lead-time variation | ✅ Complete |
+| Forecasting and robustness | 8 | Supplier reliability and risk, stockout and reorder prediction, customer segments | ✅ Complete |
+| Forecasting and robustness | 9 | Phase 3 close-out, lead-time seasonality, forecast-linked reorder, reorder cost scenarios | ✅ Complete |
+| BI and strategy | 10 | Three-page Power BI dashboard and KPI framework | ✅ Complete |
+| BI and strategy | 11 | Anomaly detection and strategy recommendations | ✅ Complete |
+| BI and strategy | 12 | Final presentation and complete repository | ✅ Complete |
+
 **Dataset:** 12 source tables covering sales orders, customers, products, suppliers, purchase orders, invoices, payments, stock ledger, branches and inventory.
- 
+
 ---
- 
+
 ## Team
  
 A three-person analytics team working in agile sprints. The former Data Scientist's share of the work is divided equally across the three.
  
-| Name | Role | Focus | Week 10 dashboard page |
-| :---- | :---- | :---- | :---- |
-| **Salim Bello Muhammad** | BI Analyst | Sales, customer and supplier data integration and reporting | Executive |
-| **Chandrashekhar Deurghare** | BI Analyst | Product, inventory and warehouse data integration and reporting; repository owner | Supplier |
-| **Ibrahim Khalil Umar** | Data Analyst | Data quality, field-level cleaning and validation | Inventory |
+| Name | Role | Focus | Week 10 dashboard page | Week 12 delivery |
+| :---- | :---- | :---- | :---- | :---- |
+| **Salim Bello Muhammad** | BI Analyst | Sales, customer and supplier data integration and reporting | Executive | Sales and fill-rate presentation, executive summary |
+| **Chandrashekhar Deurghare** | BI Analyst | Product, inventory and warehouse data integration and reporting; repository owner | Supplier | Supplier section, repository check, final push |
+| **Ibrahim Khalil Umar** | Data Analyst | Data quality, field-level cleaning and validation | Inventory | Inventory section, limits page, final validation sweep |
  
 *Former team member:* Abdibasid Mohamed Ali, Data Scientist (dataset structure review, forecasting readiness and review of findings through Week 9). His Week 4 to Week 9 contributions are credited in the weekly sections below.
  
@@ -348,6 +435,7 @@ Clone the repository and open any notebook (for example `week-05/05_deep_dive_an
 ## Repository structure
  
 ```
+├── assets/                         # README banner and project-complete graphic
 ├── processed_data/                 # Cleaned tables
 ├── raw_data/                       # Original source tables
 ├── week-01/                        # Profiling notebook and report, data dictionary draft, KPI proposal
@@ -453,7 +541,7 @@ The dataset is supplied with the programme and cannot be clarified, so these are
  
 ---
  
-## Open items
+## Carried forward
  
 - Ask the business for holding cost, ordering cost and a service target before choosing a reorder policy; quote the fill-rate gap as an upper bound with the stock-cost trade-off beside it.
 - Price and quality data would let supplier risk mean more than timing.
@@ -465,10 +553,15 @@ The dataset is supplied with the programme and cannot be clarified, so these are
  
 ---
  <br>
- 
+
 <div align="center">
- 
-# CadetX Virtual Work Experience | Heavy Supplier, Inventory & Warehouse Analytics
-# Thank You 🙏
+
+<img src="assets/project_complete.png" alt="Project complete: 12 weeks, one complete analytics project" width="460">
+
+### CadetX Virtual Work Experience · Heavy Supplier, Inventory & Warehouse Analytics
+
+**Salim Bello Muhammad** · **Chandrashekhar Deurghare** · **Ibrahim Khalil Umar**
+
+*Thank you* 🙏
+
 </div>
- 
